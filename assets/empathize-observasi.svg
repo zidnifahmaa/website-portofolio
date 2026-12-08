@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+    </style>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="1152" height="712" rx="22" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+<rect x="48" y="46" width="170" height="32" rx="16" fill="#DBEAFE"/>
+<text x="133" y="67" text-anchor="middle" font-size="13" font-weight="700" fill="#1D4ED8">02 · EMPATHIZE</text>
+<text x="48" y="112" font-size="26" font-weight="800" fill="#0B2A6F">Papan Observasi Wawancara 4 Pelaku UMKM</text>
+<text x="48" y="138" font-size="14" fill="#4B6CB7">Ringkasan temuan lapangan dari pemilik usaha kuliner, kecantikan, bengkel/oli, dan kedai kopi.</text>
+<rect x="48" y="166" width="540" height="254" rx="16" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+<rect x="64" y="182" width="508" height="34" rx="10" fill="#EFF6FF"/>
+<text x="76" y="204" font-size="13.5" font-weight="700" fill="#1D4ED8">Narasumber 1 — Angkringan MAZZAM (Annas Ahmad)</text>
+<rect x="64" y="230" width="248" height="76" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="76" y="254" font-size="11.5" font-weight="500" fill="#0B2A6F">Mencatat stok manual di buku</text>
+<text x="76" y="272" font-size="11.5" font-weight="500" fill="#0B2A6F">membuang waktu &amp; memicu</text>
+<text x="76" y="290" font-size="11.5" font-weight="500" fill="#0B2A6F">ketidaktelitian kas.</text>
+<rect x="322" y="230" width="248" height="76" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="334" y="254" font-size="11.5" font-weight="500" fill="#0B2A6F">Sering mengalami selisih antara</text>
+<text x="334" y="272" font-size="11.5" font-weight="500" fill="#0B2A6F">barang keluar dengan uang tunai</text>
+<text x="334" y="290" font-size="11.5" font-weight="500" fill="#0B2A6F">masuk.</text>
+<rect x="64" y="318" width="248" height="76" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="76" y="342" font-size="11.5" font-weight="500" fill="#0B2A6F">Terpaksa nombok pakai uang</text>
+<text x="76" y="360" font-size="11.5" font-weight="500" fill="#0B2A6F">pribadi untuk menutupi selisih &amp;</text>
+<text x="76" y="378" font-size="11.5" font-weight="500" fill="#0B2A6F">barang rusak.</text>
+<rect x="322" y="318" width="248" height="76" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="334" y="342" font-size="11.5" font-weight="500" fill="#0B2A6F">Ketiadaan data transparan memicu</text>
+<text x="334" y="360" font-size="11.5" font-weight="500" fill="#0B2A6F">rasa saling curiga antar</text>
+<text x="334" y="378" font-size="11.5" font-weight="500" fill="#0B2A6F">pengelola.</text>
+<rect x="612" y="166" width="540" height="254" rx="16" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+<rect x="628" y="182" width="508" height="34" rx="10" fill="#F0FDF4"/>
+<text x="640" y="204" font-size="13.5" font-weight="700" fill="#15803D">Narasumber 2 — Toko Sakura Beauty (Inova Dwi)</text>
+<rect x="628" y="230" width="248" height="76" rx="10" fill="#F0FDF4" stroke="#DBEAFE" stroke-width="1"/>
+<text x="640" y="254" font-size="11.5" font-weight="500" fill="#0B2A6F">Pengecekan stok manual buku vs</text>
+<text x="640" y="272" font-size="11.5" font-weight="500" fill="#0B2A6F">fisik gudang tidak efisien.</text>
+<rect x="886" y="230" width="248" height="76" rx="10" fill="#F0FDF4" stroke="#DBEAFE" stroke-width="1"/>
+<text x="898" y="254" font-size="11.5" font-weight="500" fill="#0B2A6F">Sering kecolongan barang kosmetik</text>
+<text x="898" y="272" font-size="11.5" font-weight="500" fill="#0B2A6F">kedaluwarsa hingga memicu</text>
+<text x="898" y="290" font-size="11.5" font-weight="500" fill="#0B2A6F">komplain.</text>
+<rect x="628" y="318" width="248" height="76" rx="10" fill="#F0FDF4" stroke="#DBEAFE" stroke-width="1"/>
+<text x="640" y="342" font-size="11.5" font-weight="500" fill="#0B2A6F">Kebingungan menjawab pelanggan</text>
+<text x="640" y="360" font-size="11.5" font-weight="500" fill="#0B2A6F">tentang jadwal restok barang.</text>
+<rect x="886" y="318" width="248" height="76" rx="10" fill="#F0FDF4" stroke="#DBEAFE" stroke-width="1"/>
+<text x="898" y="342" font-size="11.5" font-weight="500" fill="#0B2A6F">Butuh peringatan dini kedaluwarsa</text>
+<text x="898" y="360" font-size="11.5" font-weight="500" fill="#0B2A6F">&amp; ringkasan barang terlaris.</text>
+<rect x="48" y="442" width="540" height="254" rx="16" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+<rect x="64" y="458" width="508" height="34" rx="10" fill="#EFF6FF"/>
+<text x="76" y="480" font-size="13.5" font-weight="700" fill="#1D4ED8">Narasumber 3 — Toko Ban &amp; Oli AEROBAN (Sofyan Ilham)</text>
+<rect x="64" y="506" width="248" height="76" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="76" y="530" font-size="11.5" font-weight="500" fill="#0B2A6F">Sering lupa mencatat uang keluar</text>
+<text x="76" y="548" font-size="11.5" font-weight="500" fill="#0B2A6F">dan uang masuk di buku manual.</text>
+<rect x="322" y="506" width="248" height="76" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="334" y="530" font-size="11.5" font-weight="500" fill="#0B2A6F">Kesulitan melacak tagihan</text>
+<text x="334" y="548" font-size="11.5" font-weight="500" fill="#0B2A6F">tempo/grosir dari distributor.</text>
+<rect x="64" y="594" width="248" height="76" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="76" y="618" font-size="11.5" font-weight="500" fill="#0B2A6F">Dana operasional toko masih</text>
+<text x="76" y="636" font-size="11.5" font-weight="500" fill="#0B2A6F">sering tercampur dengan uang</text>
+<text x="76" y="654" font-size="11.5" font-weight="500" fill="#0B2A6F">pribadi.</text>
+<rect x="322" y="594" width="248" height="76" rx="10" fill="#EFF6FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="334" y="618" font-size="11.5" font-weight="500" fill="#0B2A6F">Butuh pelacakan laba kotor vs</text>
+<text x="334" y="636" font-size="11.5" font-weight="500" fill="#0B2A6F">laba bersih berdasarkan harga</text>
+<text x="334" y="654" font-size="11.5" font-weight="500" fill="#0B2A6F">modal.</text>
+<rect x="612" y="442" width="540" height="254" rx="16" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+<rect x="628" y="458" width="508" height="34" rx="10" fill="#F5F3FF"/>
+<text x="640" y="480" font-size="13.5" font-weight="700" fill="#6D28D9">Narasumber 4 — Kedai Omah Kopi (Tizan Surya)</text>
+<rect x="628" y="506" width="248" height="76" rx="10" fill="#F5F3FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="640" y="530" font-size="11.5" font-weight="500" fill="#0B2A6F">Bahan baku biji kopi rentan rusak</text>
+<text x="640" y="548" font-size="11.5" font-weight="500" fill="#0B2A6F">saat penyimpanan lembap.</text>
+<rect x="886" y="506" width="248" height="76" rx="10" fill="#F5F3FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="898" y="530" font-size="11.5" font-weight="500" fill="#0B2A6F">Harus mengeluarkan dana ekstra</text>
+<text x="898" y="548" font-size="11.5" font-weight="500" fill="#0B2A6F">mendadak untuk substitusi bahan.</text>
+<rect x="628" y="594" width="248" height="76" rx="10" fill="#F5F3FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="640" y="618" font-size="11.5" font-weight="500" fill="#0B2A6F">Pencatatan manual barang</text>
+<text x="640" y="636" font-size="11.5" font-weight="500" fill="#0B2A6F">masuk/keluar membingungkan saat</text>
+<text x="640" y="654" font-size="11.5" font-weight="500" fill="#0B2A6F">ramai.</text>
+<rect x="886" y="594" width="248" height="76" rx="10" fill="#F5F3FF" stroke="#DBEAFE" stroke-width="1"/>
+<text x="898" y="618" font-size="11.5" font-weight="500" fill="#0B2A6F">Ingin aplikasi yang mengolah data</text>
+<text x="898" y="636" font-size="11.5" font-weight="500" fill="#0B2A6F">stok, kas, dan produk terlaris</text>
+<text x="898" y="654" font-size="11.5" font-weight="500" fill="#0B2A6F">cepat.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <defs>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+    </style>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="#F8FAFF"/>
+  <rect x="1" y="1" width="388" height="842" rx="34" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+<text x="24" y="30" font-size="11" font-weight="700" fill="#0B2A6F">09:41</text>
+<rect x="148" y="14" width="94" height="22" rx="11" fill="#0B2A6F"/>
+<text x="366" y="30" text-anchor="end" font-size="10.5" font-weight="600" fill="#4B6CB7">Sinyal • 100%</text>
+
+    <circle cx="42" cy="74" r="16" fill="#EFF6FF"/><text x="42" y="79" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">‹</text>
+    <text x="72" y="80" font-size="20" font-weight="800" fill="#0B2A6F">Tutup Kasir</text>
+    <text x="24" y="108" font-size="11.5" fill="#4B6CB7">3 November 2026 · Sesi 3 · Dina</text>
+    <rect x="24" y="124" width="342" height="58" rx="14" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="40" y="148" font-size="13" font-weight="800" fill="#DC2626">Tunai kurang Rp 20.000</text>
+    <text x="40" y="168" font-size="11.5" fill="#DC2626">Hitung ulang atau isi alasan selisih.</text>
+    <rect x="24" y="196" width="342" height="148" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="40" y="222" font-size="13.5" font-weight="800" fill="#0B2A6F">Rekap penjualan</text>
+    <text x="40" y="248" font-size="12" fill="#4B6CB7">Tunai</text><text x="350" y="248" text-anchor="end" font-size="12.5" font-weight="700" fill="#0B2A6F">Rp 1.250.000</text>
+    <text x="40" y="272" font-size="12" fill="#4B6CB7">QRIS</text><text x="350" y="272" text-anchor="end" font-size="12.5" font-weight="700" fill="#0B2A6F">Rp 1.800.000</text>
+    <text x="40" y="296" font-size="12" fill="#4B6CB7">Transfer</text><text x="350" y="296" text-anchor="end" font-size="12.5" font-weight="700" fill="#0B2A6F">Rp 680.000</text>
+    <line x1="40" y1="308" x2="350" y2="308" stroke="#BFDBFE"/>
+    <text x="40" y="330" font-size="13" font-weight="800" fill="#0B2A6F">Total penjualan</text><text x="350" y="330" text-anchor="end" font-size="13.5" font-weight="800" fill="#0B2A6F">Rp 3.730.000</text>
+    <text x="24" y="372" font-size="12" font-weight="700" fill="#0B2A6F">Uang tunai fisik di laci (Rp) *</text>
+    <rect x="24" y="384" width="342" height="44" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+    <text x="40" y="411" font-size="14" font-weight="700" fill="#0B2A6F">1.230.000</text>
+    <rect x="24" y="442" width="342" height="82" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="40" y="466" font-size="12" fill="#4B6CB7">Tunai seharusnya</text><text x="350" y="466" text-anchor="end" font-size="12.5" font-weight="700" fill="#0B2A6F">Rp 1.250.000</text>
+    <text x="40" y="490" font-size="12" fill="#4B6CB7">Selisih tunai</text><text x="350" y="490" text-anchor="end" font-size="12.5" font-weight="800" fill="#DC2626">-Rp 20.000</text>
+    <text x="40" y="512" font-size="10.5" fill="#4B6CB7">QRIS / transfer tidak dihitung sebagai uang fisik.</text>
+    <text x="24" y="550" font-size="12" font-weight="700" fill="#0B2A6F">Alasan selisih *</text>
+    <rect x="24" y="562" width="342" height="58" rx="12" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="40" y="592" font-size="12" fill="#0B2A6F">Salah memberikan kembalian pada TRX-0139.</text>
+    <rect x="24" y="750" width="160" height="46" rx="14" fill="#FFFFFF" stroke="#BFDBFE"/><text x="104" y="778" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">Hitung Ulang</text>
+    <rect x="196" y="750" width="170" height="46" rx="14" fill="#1D4ED8"/><text x="281" y="778" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">Tutup Kasir</text>
+    
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+    </style>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="#F8FAFF"/>
+  <rect x="20" y="20" width="1160" height="680" rx="22" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+<rect x="20" y="20" width="1160" height="84" rx="22" fill="url(#navyGrad)"/>
+<rect x="20" y="80" width="1160" height="24" fill="#1E40AF"/>
+<text x="48" y="64" font-size="25" font-weight="800" fill="#FFFFFF">Affinity Diagram — Pengelompokan Masalah UMKM</text>
+<text x="48" y="88" font-size="13" fill="#DBEAFE">Sintesis temuan wawancara ke dalam 5 klaster kebutuhan utama sistem Cashieryn</text>
+<rect x="40" y="124" width="214" height="44" rx="10" fill="#1D4ED8"/>
+<text x="147" y="151" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">1 · Manajemen Stok</text>
+<rect x="40" y="182" width="214" height="110" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="54" y="210" font-size="12" font-weight="600" fill="#0B2A6F">Pencatatan manual di buku</text>
+<text x="54" y="230" font-size="12" font-weight="600" fill="#0B2A6F">rentan human error.</text>
+<rect x="40" y="306" width="214" height="110" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="54" y="334" font-size="12" font-weight="600" fill="#0B2A6F">Cek stok buku vs gudang</text>
+<text x="54" y="354" font-size="12" font-weight="600" fill="#0B2A6F">tidak efisien.</text>
+<rect x="40" y="430" width="214" height="110" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="54" y="458" font-size="12" font-weight="600" fill="#0B2A6F">Bahan baku rusak tidak</text>
+<text x="54" y="478" font-size="12" font-weight="600" fill="#0B2A6F">terdata rapi.</text>
+<rect x="40" y="554" width="214" height="110" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="54" y="582" font-size="12" font-weight="600" fill="#0B2A6F">Butuh notifikasi stok</text>
+<text x="54" y="602" font-size="12" font-weight="600" fill="#0B2A6F">menipis &amp; kedaluwarsa.</text>
+<rect x="266" y="124" width="214" height="44" rx="10" fill="#B91C1C"/>
+<text x="373" y="151" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">2 · Keuangan &amp; Kas</text>
+<rect x="266" y="182" width="214" height="110" rx="12" fill="#FEF2F2" stroke="#BFDBFE" stroke-width="1"/>
+<text x="280" y="210" font-size="12" font-weight="600" fill="#0B2A6F">Sering selisih antara</text>
+<text x="280" y="230" font-size="12" font-weight="600" fill="#0B2A6F">barang keluar &amp; kas.</text>
+<rect x="266" y="306" width="214" height="110" rx="12" fill="#FEF2F2" stroke="#BFDBFE" stroke-width="1"/>
+<text x="280" y="334" font-size="12" font-weight="600" fill="#0B2A6F">Pemilik nombok pakai uang</text>
+<text x="280" y="354" font-size="12" font-weight="600" fill="#0B2A6F">pribadi.</text>
+<rect x="266" y="430" width="214" height="110" rx="12" fill="#FEF2F2" stroke="#BFDBFE" stroke-width="1"/>
+<text x="280" y="458" font-size="12" font-weight="600" fill="#0B2A6F">Uang keluar-masuk lupa</text>
+<text x="280" y="478" font-size="12" font-weight="600" fill="#0B2A6F">dicatat.</text>
+<rect x="266" y="554" width="214" height="110" rx="12" fill="#FEF2F2" stroke="#BFDBFE" stroke-width="1"/>
+<text x="280" y="582" font-size="12" font-weight="600" fill="#0B2A6F">Laba hilang karena catatan</text>
+<text x="280" y="602" font-size="12" font-weight="600" fill="#0B2A6F">tidak sinkron.</text>
+<rect x="492" y="124" width="214" height="44" rx="10" fill="#1E40AF"/>
+<text x="599" y="151" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">3 · Efisiensi Operasional</text>
+<rect x="492" y="182" width="214" height="110" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="506" y="210" font-size="12" font-weight="600" fill="#0B2A6F">Bingung saat ditanya</text>
+<text x="506" y="230" font-size="12" font-weight="600" fill="#0B2A6F">jadwal restok.</text>
+<rect x="492" y="306" width="214" height="110" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="506" y="334" font-size="12" font-weight="600" fill="#0B2A6F">Dana ekstra mendadak</text>
+<text x="506" y="354" font-size="12" font-weight="600" fill="#0B2A6F">mengganggu kas.</text>
+<rect x="492" y="430" width="214" height="110" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="506" y="458" font-size="12" font-weight="600" fill="#0B2A6F">Pelayanan lambat tanpa</text>
+<text x="506" y="478" font-size="12" font-weight="600" fill="#0B2A6F">sistem POS.</text>
+<rect x="492" y="554" width="214" height="110" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="506" y="582" font-size="12" font-weight="600" fill="#0B2A6F">Butuh antarmuka cepat &amp;</text>
+<text x="506" y="602" font-size="12" font-weight="600" fill="#0B2A6F">mudah bagi kasir.</text>
+<rect x="718" y="124" width="214" height="44" rx="10" fill="#15803D"/>
+<text x="825" y="151" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">4 · Laporan &amp; Analisis</text>
+<rect x="718" y="182" width="214" height="110" rx="12" fill="#F0FDF4" stroke="#BFDBFE" stroke-width="1"/>
+<text x="732" y="210" font-size="12" font-weight="600" fill="#0B2A6F">Hitung laba bersih bulanan</text>
+<text x="732" y="230" font-size="12" font-weight="600" fill="#0B2A6F">memakan waktu.</text>
+<rect x="718" y="306" width="214" height="110" rx="12" fill="#F0FDF4" stroke="#BFDBFE" stroke-width="1"/>
+<text x="732" y="334" font-size="12" font-weight="600" fill="#0B2A6F">Butuh laporan laba/rugi</text>
+<text x="732" y="354" font-size="12" font-weight="600" fill="#0B2A6F">otomatis.</text>
+<rect x="718" y="430" width="214" height="110" rx="12" fill="#F0FDF4" stroke="#BFDBFE" stroke-width="1"/>
+<text x="732" y="458" font-size="12" font-weight="600" fill="#0B2A6F">Butuh catat harga modal vs</text>
+<text x="732" y="478" font-size="12" font-weight="600" fill="#0B2A6F">harga jual.</text>
+<rect x="718" y="554" width="214" height="110" rx="12" fill="#F0FDF4" stroke="#BFDBFE" stroke-width="1"/>
+<text x="732" y="582" font-size="12" font-weight="600" fill="#0B2A6F">Analisis produk terlaris</text>
+<text x="732" y="602" font-size="12" font-weight="600" fill="#0B2A6F">untuk restok.</text>
+<rect x="944" y="124" width="214" height="44" rx="10" fill="#6D28D9"/>
+<text x="1051" y="151" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">5 · Kepercayaan &amp; Tim</text>
+<rect x="944" y="182" width="214" height="110" rx="12" fill="#F5F3FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="958" y="210" font-size="12" font-weight="600" fill="#0B2A6F">Minim transparansi memicu</text>
+<text x="958" y="230" font-size="12" font-weight="600" fill="#0B2A6F">saling curiga.</text>
+<rect x="944" y="306" width="214" height="110" rx="12" fill="#F5F3FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="958" y="334" font-size="12" font-weight="600" fill="#0B2A6F">Risiko barang kedaluwarsa</text>
+<text x="958" y="354" font-size="12" font-weight="600" fill="#0B2A6F">terlewat.</text>
+<rect x="944" y="430" width="214" height="110" rx="12" fill="#F5F3FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="958" y="458" font-size="12" font-weight="600" fill="#0B2A6F">Butuh riwayat pergerakan &amp;</text>
+<text x="958" y="478" font-size="12" font-weight="600" fill="#0B2A6F">hak akses PIN.</text>
+<rect x="944" y="554" width="214" height="110" rx="12" fill="#F5F3FF" stroke="#BFDBFE" stroke-width="1"/>
+<text x="958" y="582" font-size="12" font-weight="600" fill="#0B2A6F">Sistem tepercaya menjaga</text>
+<text x="958" y="602" font-size="12" font-weight="600" fill="#0B2A6F">mitra kerja.</text>
+</svg>

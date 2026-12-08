@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <defs>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+    </style>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="#F8FAFF"/>
+  <rect x="1" y="1" width="388" height="842" rx="34" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+<text x="24" y="30" font-size="11" font-weight="700" fill="#0B2A6F">09:41</text>
+<rect x="148" y="14" width="94" height="22" rx="11" fill="#0B2A6F"/>
+<text x="366" y="30" text-anchor="end" font-size="10.5" font-weight="600" fill="#4B6CB7">Sinyal • 100%</text>
+
+    <text x="24" y="76" font-size="22" font-weight="800" fill="#0B2A6F">Dasbor Usaha</text>
+    <text x="24" y="96" font-size="12" fill="#4B6CB7">Rabu, 28 Okt 2026</text>
+    <circle cx="348" cy="76" r="18" fill="#DBEAFE"/><text x="348" y="81" text-anchor="middle" font-size="12" font-weight="800" fill="#1D4ED8">MZ</text>
+    <rect x="24" y="114" width="342" height="38" rx="12" fill="#EFF6FF" stroke="#DBEAFE"/>
+    <text x="38" y="137" font-size="12" font-weight="700" fill="#0B2A6F">Toko: Kasir Toko</text>
+    <text x="352" y="137" text-anchor="end" font-size="11.5" fill="#4B6CB7">Pemilik: Mas Zidni</text>
+    <rect x="24" y="166" width="164" height="84" rx="14" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <text x="38" y="188" font-size="11" fill="#15803D">Omzet hari ini</text><text x="38" y="214" font-size="17" font-weight="800" fill="#15803D">Rp 3.730.000</text><text x="38" y="234" font-size="10.5" font-weight="600" fill="#16A34A">Naik 12% dari kemarin</text>
+    <rect x="200" y="166" width="166" height="84" rx="14" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="214" y="188" font-size="11" fill="#4B6CB7">Pengeluaran</text><text x="214" y="214" font-size="17" font-weight="800" fill="#0B2A6F">Rp 520.000</text><text x="214" y="234" font-size="10.5" fill="#4B6CB7">3 catatan hari ini</text>
+    <rect x="24" y="264" width="342" height="150" rx="16" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="40" y="290" font-size="12" font-weight="600" fill="#4B6CB7">Sisa stok</text><text x="40" y="316" font-size="18" font-weight="800" fill="#0B2A6F">1.240 item</text>
+    <rect x="256" y="276" width="94" height="24" rx="12" fill="#FEE2E2"/><text x="303" y="292" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">6 hampir habis</text>
+    <text x="40" y="346" font-size="12" fill="#0B2A6F">Gula 1 kg</text><rect x="190" y="338" width="90" height="7" rx="3.5" fill="#E2E8F0"/><rect x="190" y="338" width="66" height="7" rx="3.5" fill="#1D4ED8"/><text x="350" y="346" text-anchor="end" font-size="11.5" font-weight="600" fill="#0B2A6F">Sisa 15</text>
+    <text x="40" y="372" font-size="12" fill="#0B2A6F">Minyak goreng 1 L</text><rect x="190" y="364" width="90" height="7" rx="3.5" fill="#E2E8F0"/><rect x="190" y="364" width="36" height="7" rx="3.5" fill="#DC2626"/><text x="350" y="372" text-anchor="end" font-size="11.5" font-weight="600" fill="#DC2626">Sisa 8</text>
+    <text x="40" y="398" font-size="12" fill="#0B2A6F">Telur 1 kg</text><rect x="190" y="390" width="90" height="7" rx="3.5" fill="#E2E8F0"/><rect x="190" y="390" width="22" height="7" rx="3.5" fill="#DC2626"/><text x="350" y="398" text-anchor="end" font-size="11.5" font-weight="600" fill="#DC2626">Sisa 4</text>
+    <text x="24" y="454" font-size="14.5" font-weight="800" fill="#0B2A6F">Omzet 7 Hari Terakhir</text>
+    <rect x="34" y="620" width="32" height="76" rx="6" fill="#BFDBFE"/><text x="50" y="716" text-anchor="middle" font-size="10.5" fill="#4B6CB7">Kam</text><rect x="82" y="592" width="32" height="104" rx="6" fill="#BFDBFE"/><text x="98" y="716" text-anchor="middle" font-size="10.5" fill="#4B6CB7">Jum</text><rect x="130" y="610" width="32" height="86" rx="6" fill="#BFDBFE"/><text x="146" y="716" text-anchor="middle" font-size="10.5" fill="#4B6CB7">Sab</text><rect x="178" y="574" width="32" height="122" rx="6" fill="#BFDBFE"/><text x="194" y="716" text-anchor="middle" font-size="10.5" fill="#4B6CB7">Min</text><rect x="226" y="594" width="32" height="102" rx="6" fill="#BFDBFE"/><text x="242" y="716" text-anchor="middle" font-size="10.5" fill="#4B6CB7">Sen</text><rect x="274" y="560" width="32" height="136" rx="6" fill="#BFDBFE"/><text x="290" y="716" text-anchor="middle" font-size="10.5" fill="#4B6CB7">Sel</text><rect x="322" y="570" width="32" height="126" rx="6" fill="#1D4ED8"/><text x="338" y="716" text-anchor="middle" font-size="10.5" fill="#4B6CB7">Rab</text>
+    
+<rect x="2" y="772" width="386" height="68" fill="#FFFFFF"/>
+<line x1="2" y1="772" x2="388" y2="772" stroke="#DBEAFE" stroke-width="1.5"/>
+<rect x="28" y="780" width="44" height="24" rx="12" fill="#EFF6FF"/>
+<circle cx="50" cy="792" r="5" fill="#1D4ED8"/>
+<text x="50" y="819" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">Beranda</text>
+<circle cx="146" cy="792" r="5" fill="#64748B"/>
+<text x="146" y="819" text-anchor="middle" font-size="10.5" font-weight="500" fill="#64748B">Laporan</text>
+<circle cx="242" cy="792" r="5" fill="#64748B"/>
+<text x="242" y="819" text-anchor="middle" font-size="10.5" font-weight="500" fill="#64748B">Dana</text>
+<circle cx="338" cy="792" r="5" fill="#64748B"/>
+<text x="338" y="819" text-anchor="middle" font-size="10.5" font-weight="500" fill="#64748B">Pengaturan</text>
+</svg>

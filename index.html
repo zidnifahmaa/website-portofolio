@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cashieryn — Portofolio Studi Kasus UI/UX | Muhammad Zidni Fahma Nabbaha</title>
+  <meta name="description" content="Portofolio Studi Kasus UI/UX Design Thinking Cashieryn — Solusi Kasir Digital Modern untuk Bisnis Anda oleh Muhammad Zidni Fahma Nabbaha (254311042 / TRPL Semester 3), memuat lengkap 78 frame dari Figma." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%231D4ED8'/%3E%3Cpath d='M25 11A10 10 0 1 0 25 25' fill='none' stroke='%23fff' stroke-width='3.8' stroke-linecap='round'/%3E%3Crect x='15' y='19' width='2.4' height='4' rx='1' fill='%23fff'/%3E%3Crect x='18.5' y='16' width='2.4' height='7' rx='1' fill='%23fff'/%3E%3Crect x='22' y='13' width='2.4' height='10' rx='1' fill='%23fff'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- Sticky Pill Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand-mark" href="#hero">
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#1D4ED8" />
+          <path d="M25 11.2A10 10 0 1 0 25 24.8" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+          <rect x="14.8" y="18.8" width="2.2" height="4.2" rx="1" fill="#FFFFFF" />
+          <rect x="18.2" y="16" width="2.2" height="7" rx="1" fill="#FFFFFF" />
+          <rect x="21.6" y="13" width="2.2" height="10" rx="1" fill="#FFFFFF" />
+        </svg>
+        <span>Cashieryn</span>
+      </a>
+
+      <nav aria-label="Navigasi fase Design Thinking">
+        <ul class="nav-list">
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#empathize">Empathize</a></li>
+          <li><a href="#define">Define</a></li>
+          <li><a href="#ideate">Ideate</a></li>
+          <li><a href="#prototype">Prototype</a></li>
+          <li><a href="#test">Test</a></li>
+          <li><a href="#refleksi">Refleksi</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Ubah tema warna">
+          <span id="theme-label">DARK</span>
+        </button>
+        <a class="nav-cta" href="#prototipe">Coba Prototipe</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-split-wrap">
+    <div class="hero-split">
+      <div class="hero-left">
+        <div class="hero-brand-pill">
+          <svg width="22" height="22" viewBox="0 0 36 36" aria-hidden="true">
+            <rect width="36" height="36" rx="9" fill="#1D4ED8" />
+            <path d="M25 11.2A10 10 0 1 0 25 24.8" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+            <rect x="14.8" y="18.8" width="2.2" height="4.2" rx="1" fill="#FFFFFF" />
+            <rect x="18.2" y="16" width="2.2" height="7" rx="1" fill="#FFFFFF" />
+            <rect x="21.6" y="13" width="2.2" height="10" rx="1" fill="#FFFFFF" />
+          </svg>
+          <span>Proyek UAS Perancangan UI/UX · TRPL Semester 3</span>
+        </div>
+
+        <h1 class="hero-wordmark">Cashieryn</h1>
+        <p class="hero-headline">
+          Solusi <em>Kasir Digital Modern</em> untuk Bisnis Anda.
+        </p>
+        <p class="hero-sub">
+          Studi kasus perancangan aplikasi kasir dan manajemen keuangan UMKM yang menyinkronkan stok otomatis, memisahkan dana operasional toko dari uang pribadi, serta menghadirkan rekonsiliasi shift kasir yang transparan.
+        </p>
+
+        <div class="btn-row">
+          <a class="btn-solid" href="#prototipe">Coba Prototipe Figma</a>
+          <a class="btn-outline" href="#profil">Baca Studi Kasus ↓</a>
+        </div>
+
+        <div class="hero-stats-row">
+          <div class="hero-stat-item">
+            <strong>5 Fase</strong>
+            <span>Design Thinking</span>
+          </div>
+          <div class="hero-stat-item">
+            <strong>78 Layar</strong>
+            <span>Lengkap dari Figma</span>
+          </div>
+          <div class="hero-stat-item">
+            <strong>12 Modul</strong>
+            <span>Pemilik &amp; Kasir</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-mockup-card">
+          <div class="hero-float-badge badge-top">
+            <span class="dot-blue" aria-hidden="true"></span>
+            <span>78 Frame · 12 Alur Lengkap</span>
+          </div>
+
+          <div class="hero-phones-pair">
+            <img class="phone-shot-main" src="assets/screen-17.svg" alt="Pratinjau 04.01 Dasbor Usaha Cashieryn" />
+            <img class="phone-shot-secondary" src="assets/screen-46.svg" alt="Pratinjau 10.01 Layar Kasir dan Keranjang Cashieryn" />
+          </div>
+
+          <div class="hero-float-badge badge-bottom">
+            <span>Muhammad Zidni F. N. · 254311042</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="rail">
+    <div class="draw-rule"></div>
+
+    <!-- 01 / Profil Proyek -->
+    <section id="profil">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-bar-num">01 /</span>
+          <span>Profil Proyek</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h2 class="block-title">Identitas proyek &amp; <em>konteks</em> perancangan.</h2>
+          <p class="block-lead">
+            Cashieryn dirancang sebagai bagian dari Proyek Ujian Akhir Semester mata kuliah Perancangan UI/UX di Program Studi Teknologi Rekayasa Perangkat Lunak (TRPL).
+          </p>
+        </div>
+
+        <div class="profile-grid">
+          <div class="profile-cell">
+            <div class="profile-label">Nama Mahasiswa</div>
+            <div class="profile-value">Muhammad Zidni Fahma Nabbaha</div>
+          </div>
+          <div class="profile-cell">
+            <div class="profile-label">NIM / Program Studi</div>
+            <div class="profile-value">254311042 / TRPL (SEMESTER 3)</div>
+          </div>
+          <div class="profile-cell">
+            <div class="profile-label">Dosen Pengampu</div>
+            <div class="profile-value">Rahmania Kumalasari, S.Kom., M.Kom.</div>
+          </div>
+          <div class="profile-cell">
+            <div class="profile-label">Judul Proyek</div>
+            <div class="profile-value">Cashieryn — Solusi Kasir Digital Modern untuk Bisnis Anda</div>
+          </div>
+        </div>
+
+        <div class="phase-grid">
+          <div class="phase-card">
+            <span class="phase-card-tag">Latar Belakang</span>
+            <h3>Mengatasi Selisih Stok &amp; Dana Usaha Tercampur</h3>
+            <p>
+              Banyak pelaku UMKM masih mencatat transaksi dan stok secara manual di buku tulis. Akibatnya sering terjadi selisih antara barang keluar dengan uang kas masuk, pemilik terpaksa menalangi kerugian dengan uang pribadi, serta kesulitan menghitung laba bersih tanpa keahlian akuntansi.
+            </p>
+          </div>
+          <div class="phase-card">
+            <span class="phase-card-tag">Tujuan &amp; Cakupan Peran</span>
+            <h3>Satu Aplikasi Terpisah untuk Pemilik &amp; Kasir</h3>
+            <p>
+              Cashieryn memisahkan hak akses melalui PIN khusus: <strong>Kasir</strong> berfokus pada transaksi cepat, pembayaran Tunai/QRIS/Transfer, riwayat sesi, dan tutup kasir; sementara <strong>Pemilik Usaha</strong> memantau dasbor omzet, laporan laba otomatis, dana operasional terpisah, dan manajemen kasir.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="draw-rule"></div>
+
+    <!-- 02 / Empathize -->
+    <section id="empathize">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-bar-num">02 /</span>
+          <span>Empathize</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h2 class="block-title">Memahami kendala nyata <em>pelaku UMKM</em> di lapangan.</h2>
+          <p class="block-lead">
+            Tahap empati dilakukan melalui wawancara dan observasi langsung terhadap 4 pemilik usaha UMKM dari sektor kuliner, kecantikan, otomotif, dan kedai kopi.
+          </p>
+        </div>
+
+        <div class="phase-grid">
+          <div class="phase-card">
+            <span class="phase-card-tag">4 Narasumber Riset</span>
+            <h3>Profil Responden Lapangan</h3>
+            <ul>
+              <li><strong>Annas Ahmad 'Azizi</strong> — Pemilik Angkringan MAZZAM (Ponorogo)</li>
+              <li><strong>Inova Dwi</strong> — Pemilik Toko Kecantikan Sakura Beauty (Dolopo, Madiun)</li>
+              <li><strong>Sofyan Ilham Noviansyah</strong> — Pemilik Toko Ban &amp; Oli AEROBAN (Takeran, Magetan)</li>
+              <li><strong>Tizan Surya</strong> — Pemilik Kedai Omah Kopi (Kawedanan, Magetan)</li>
+            </ul>
+          </div>
+          <div class="phase-card">
+            <span class="phase-card-tag">Temuan Utama</span>
+            <h3>3 Pain Points Terbesar</h3>
+            <ul>
+              <li><strong>Selisih Kas &amp; Stok:</strong> Pencatatan manual memicu ketidaksinkronan barang keluar dan uang kas sehingga pemilik kerap nombok.</li>
+              <li><strong>Dana Usaha Tercampur:</strong> Pemilik kesulitan membedakan uang operasional toko dengan uang pribadi maupun modal tambahan.</li>
+              <li><strong>Minim Transparansi &amp; Laporan:</strong> Penghitungan laba bersih memakan waktu lama dan tidak ada rekam jejak per shift kasir.</li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="logo-specimen">
+          <button class="artifact-btn" type="button" data-lightbox="assets/empathize-observasi.svg" data-caption="Gambar 2.1 — Papan Observasi Hasil Wawancara 4 Narasumber UMKM (Angkringan MAZZAM, Sakura Beauty, AEROBAN, Omah Kopi).">
+            <img src="assets/empathize-observasi.svg" alt="Papan Observasi Wawancara 4 Pelaku UMKM Cashieryn" />
+          </button>
+          <figcaption class="artifact-caption">
+            <strong>Gambar 2.1 — Papan Observasi Wawancara 4 Narasumber UMKM.</strong> Ketuk gambar untuk memperbesar dan melihat seluruh catatan sticky notes dari tiap responden.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="draw-rule"></div>
+
+    <!-- 03 / Define -->
+    <section id="define">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-bar-num">03 /</span>
+          <span>Define</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h2 class="block-title">Menyaring temuan menjadi <em>fokus masalah</em> utama.</h2>
+          <p class="block-lead">
+            Seluruh catatan observasi dikelompokkan dalam Affinity Diagram, dibandingkan dengan kompetitor POS eksisting, lalu dirumuskan menjadi User Persona dan Problem Statement.
+          </p>
+        </div>
+
+        <div class="artifact-grid">
+          <figure class="artifact-card">
+            <button class="artifact-btn" type="button" data-lightbox="assets/define-affinity.svg" data-caption="Gambar 3.1 — Affinity Diagram: 5 klaster masalah (Manajemen Stok, Keuangan & Kas, Efisiensi Operasional, Laporan & Analisis, Kepercayaan & Tim).">
+              <img src="assets/define-affinity.svg" alt="Affinity Diagram 5 Klaster Masalah Cashieryn" />
+            </button>
+            <figcaption class="artifact-caption">
+              <strong>Gambar 3.1 — Affinity Diagram (5 Klaster).</strong> Pengelompokan kebutuhan stok, kas, operasional, laporan, dan transparansi tim.
+            </figcaption>
+          </figure>
+
+          <figure class="artifact-card">
+            <button class="artifact-btn" type="button" data-lightbox="assets/define-competitive.svg" data-caption="Gambar 3.2 — Competitive Analysis: Perbandingan MOKA POS, Kasir Pintar, dan Majoo serta peluang diferensiasi Cashieryn.">
+              <img src="assets/define-competitive.svg" alt="Competitive Analysis MOKA POS vs Kasir Pintar vs Majoo" />
+            </button>
+            <figcaption class="artifact-caption">
+              <strong>Gambar 3.2 — Competitive Analysis.</strong> Memetakan kelebihan dan celah MOKA POS, Kasir Pintar, serta Majoo bagi UMKM kecil-menengah.
+            </figcaption>
+          </figure>
+
+          <figure class="artifact-card">
+            <button class="artifact-btn" type="button" data-lightbox="assets/define-persona.svg" data-caption="Gambar 3.3 — User Persona: Profil 4 pemilik UMKM (Annas Ahmad, Inova Dwi, Sofyan Ilham, dan Tizan Surya).">
+              <img src="assets/define-persona.svg" alt="User Persona 4 Pemilik UMKM Cashieryn" />
+            </button>
+            <figcaption class="artifact-caption">
+              <strong>Gambar 3.3 — User Persona (4 Responden).</strong> Rangkuman tujuan, kebiasaan, dan kendala harian target pengguna utama.
+            </figcaption>
+          </figure>
+
+          <figure class="artifact-card">
+            <button class="artifact-btn" type="button" data-lightbox="assets/define-problem.svg" data-caption="Gambar 3.4 — Define: Sintesis Insight & Main Problem Statement Cashieryn.">
+              <img src="assets/define-problem.svg" alt="Sintesis Insight dan Problem Statement Cashieryn" />
+            </button>
+            <figcaption class="artifact-caption">
+              <strong>Gambar 3.4 — Insight &amp; Problem Statement.</strong> Rumusan masalah inti dari pola keluhan lintas responden.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="phase-grid" style="margin-top: 24px;">
+          <div class="phase-card">
+            <span class="phase-card-tag">Problem Statement</span>
+            <h3>Rumusan Masalah Utama</h3>
+            <p>
+              Pelaku UMKM membutuhkan sistem kasir digital yang otomatis memotong stok saat transaksi berlangsung, memisahkan pencatatan dana operasional toko dari uang pribadi, menyajikan laporan laba rugi sederhana, dan menyediakan rekonsiliasi tutup kasir transparan agar pemilik usaha tidak lagi menanggung kerugian akibat selisih pencatatan.
+            </p>
+          </div>
+          <div class="phase-card">
+            <span class="phase-card-tag">How Might We (HMW 7–10)</span>
+            <h3>Pertanyaan Pemicu Solusi</h3>
+            <ul>
+              <li><strong>HMW 7:</strong> Bagaimana mencegah kerugian UMKM akibat selisih stok agar pemilik tidak perlu nombok dengan uang pribadi?</li>
+              <li><strong>HMW 8:</strong> Bagaimana menciptakan pencatatan stok dan kasir otomatis agar data stok dan uang selalu sinkron?</li>
+              <li><strong>HMW 9:</strong> Bagaimana menyajikan pergerakan barang &amp; hak akses secara transparan untuk menghilangkan saling curiga?</li>
+              <li><strong>HMW 10:</strong> Bagaimana menyajikan laporan keuangan ringkas agar pemilik mudah mengambil keputusan tanpa keahlian akuntansi?</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="draw-rule"></div>
+
+    <!-- 04 / Ideate -->
+    <section id="ideate">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-bar-num">04 /</span>
+          <span>Ideate</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h2 class="block-title">Merancang ide fitur &amp; <em>prioritas</em> implementasi.</h2>
+          <p class="block-lead">
+            Dari pertanyaan How Might We (HMW 7–10), tim melakukan brainstorming solusi fitur lalu memetakannya ke dalam matriks Impact vs Effort untuk menentukan ruang lingkup MVP Cashieryn.
+          </p>
+        </div>
+
+        <div class="artifact-grid">
+          <figure class="artifact-card">
+            <button class="artifact-btn" type="button" data-lightbox="assets/ideate-hmw.svg" data-caption="Gambar 4.1 — Papan Brainstorming Ide Solusi untuk HMW 7 hingga HMW 10.">
+              <img src="assets/ideate-hmw.svg" alt="Brainstorming HMW 7 sampai 10 Cashieryn" />
+            </button>
+            <figcaption class="artifact-caption">
+              <strong>Gambar 4.1 — Brainstorming HMW 7–10.</strong> Rincian gagasan fitur dari anggota tim untuk menjawab setiap rumusan masalah.
+            </figcaption>
+          </figure>
+
+          <figure class="artifact-card">
+            <button class="artifact-btn" type="button" data-lightbox="assets/ideate-prioritization.svg" data-caption="Gambar 4.2 — Prioritization Matrix (Impact vs Effort) untuk fitur MVP Cashieryn.">
+              <img src="assets/ideate-prioritization.svg" alt="Prioritization Matrix Impact vs Effort Cashieryn" />
+            </button>
+            <figcaption class="artifact-caption">
+              <strong>Gambar 4.2 — Prioritization Matrix.</strong> Pengurutan ide berdasarkan dampak bisnis terhadap tingkat kompleksitas pengerjaan.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-cell">
+            <div class="principle-num">PRIORITAS 01 · HIGH IMPACT</div>
+            <h3>Hak Akses PIN &amp; Pemisahan Dana</h3>
+            <p>
+              Pemisahan autentikasi PIN Pemilik Usaha dan Kasir, serta modul Dana Operasional Toko yang dipisah tegas dari pencatatan Uang Pribadi.
+            </p>
+          </div>
+          <div class="principle-cell">
+            <div class="principle-num">PRIORITAS 02 · HIGH IMPACT</div>
+            <h3>Dasbor &amp; Laba Otomatis</h3>
+            <p>
+              Ringkasan omzet harian, stok menipis, serta laporan laba kotor dan laba bersih otomatis berdasarkan selisih harga modal dan harga jual.
+            </p>
+          </div>
+          <div class="principle-cell">
+            <div class="principle-num">PRIORITAS 03 · HIGH IMPACT</div>
+            <h3>Kasir Cepat &amp; Rekonsiliasi Shift</h3>
+            <p>
+              Alur keranjang transaksi Tunai/QRIS/Transfer dengan kalkulator kembalian otomatis dan validasi selisih tunai fisik saat Tutup Kasir.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="draw-rule"></div>
+
+    <!-- 05 / Prototype -->
+    <section id="prototype">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-bar-num">05 /</span>
+          <span>Prototype</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h2 class="block-title">Dari wireflow awal ke <em>78 layar biru–putih</em> lengkap.</h2>
+          <p class="block-lead">
+            Solusi prioritas diwujudkan ke dalam 41+ layar wireframe awal, sistem desain biru–putih (UI Kit Cashieryn, Typography Specimen, Color Specimen), serta seluruh <strong>78 frame layar High-Fidelity</strong> di file Figma Muhammad Zidni Fahma Nabbaha.
+          </p>
+        </div>
+
+        <div class="artifact-grid">
+          <figure class="artifact-card">
+            <button class="artifact-btn" type="button" data-lightbox="assets/prototype-wireflow.png" data-caption="Gambar 5.1 — Wireflow & Arsitektur 41+ Layar Cashieryn dari file Kelompok 1 (Akun Toko, Dasbor, Laporan, Dana, Pengaturan, dan Alur Kasir).">
+              <img src="assets/prototype-wireflow.png" alt="Wireflow dan Wireframe Cashieryn Kelompok 1" />
+            </button>
+            <figcaption class="artifact-caption">
+              <strong>Gambar 5.1 — Wireflow &amp; Wireframe (41+ Layar).</strong> Alur terstruktur dari registrasi toko hingga tutup kasir —
+              <a class="inline-link" href="https://www.figma.com/design/g8fvB92a8wt4r4fq7ASH78/KELOMPOK-1-JOS-GANDOS?node-id=0-1&p=f&t=7ktqLFgldsdJzIi6-0" target="_blank" rel="noopener noreferrer">Lihat di Figma ↗</a>
+            </figcaption>
+          </figure>
+
+          <figure class="artifact-card">
+            <button class="artifact-btn" type="button" data-lightbox="assets/prototype-uikit.svg" data-caption="Gambar 5.2 — UI Kit Cashieryn, Color Specimen (#EFF6FF–#1E40AF, #0B2A6F), & Typography Specimen (Plus Jakarta Sans & Inter).">
+              <img src="assets/prototype-uikit.svg" alt="Cashieryn UI Kit dan Design System Biru Putih" />
+            </button>
+            <figcaption class="artifact-caption">
+              <strong>Gambar 5.2 — UI Kit, Warna &amp; Typography Specimen.</strong> Token biru–putih, tipografi, ikon, dan komponen —
+              <a class="inline-link" href="https://www.figma.com/design/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=204-276&t=ckNvgEB9N3t4s7UZ-0" target="_blank" rel="noopener noreferrer">Lihat di Figma ↗</a>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- High-Fidelity Screen Gallery (ALL 78 FRAMES) -->
+        <div class="block-head sub-block-head">
+          <h3 class="block-title block-title--sub">Galeri Lengkap <em>78 Frame</em> Figma Cashieryn (01.01–12.03).</h3>
+          <p class="block-lead">
+            Mencakup seluruh 12 modul di halaman Prototype Figma Anda tanpa satu pun frame yang terlewat. Gunakan filter untuk meninjau per peran atau ketuk layar untuk memperbesar di Lightbox.
+          </p>
+        </div>
+
+        <div class="gallery-filters" role="tablist" aria-label="Filter kategori layar UI">
+          <button class="filter-chip is-active" type="button" role="tab" aria-selected="true" data-filter="all">Semua Layar (78)</button>
+          <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="auth">Akun &amp; PIN (16)</button>
+          <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="pemilik">Dasbor, Dana &amp; Pengaturan (28)</button>
+          <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="kasir">Kasir, Riwayat &amp; Tutup Shift (34)</button>
+        </div>
+
+        <div class="hairline-grid" id="screen-gallery">
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 01</span><span class="cell-badge">Akun Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-01.svg" data-caption="Screen 01 — 01.01 · On Boarding: Layar pembuka biru navy dengan logo Cashieryn dan tagline Solusi Kasir Digital Modern.">
+              <img src="assets/screen-01.svg" alt="01.01 · On Boarding" loading="lazy" />
+            </button>
+            <h3 class="cell-title">01.01 · On Boarding</h3>
+            <p class="cell-desc">Layar pembuka biru navy dengan logo Cashieryn dan tagline Solusi Kasir Digital Modern.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 02</span><span class="cell-badge">Akun Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-02.svg" data-caption="Screen 02 — 01.02 · Daftar Akun Toko: Form registrasi akun toko kosong (Nama Toko, Pemilik, Email, Password, PIN Pemilik).">
+              <img src="assets/screen-02.svg" alt="01.02 · Daftar Akun Toko" loading="lazy" />
+            </button>
+            <h3 class="cell-title">01.02 · Daftar Akun Toko</h3>
+            <p class="cell-desc">Form registrasi akun toko kosong (Nama Toko, Pemilik, Email, Password, PIN Pemilik).</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 03</span><span class="cell-badge">Akun Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-03.svg" data-caption="Screen 03 — 01.03 · Daftar Akun Toko (Terisi): State form pendaftaran akun toko yang telah terisi lengkap siap dikirim.">
+              <img src="assets/screen-03.svg" alt="01.03 · Daftar Akun Toko (Terisi)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">01.03 · Daftar Akun Toko (Terisi)</h3>
+            <p class="cell-desc">State form pendaftaran akun toko yang telah terisi lengkap siap dikirim.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 04</span><span class="cell-badge">Akun Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-04.svg" data-caption="Screen 04 — 01.04 · Akun Berhasil Dibuat: Layar konfirmasi pembuatan akun berhasil dengan indikator progres otomatis.">
+              <img src="assets/screen-04.svg" alt="01.04 · Akun Berhasil Dibuat" loading="lazy" />
+            </button>
+            <h3 class="cell-title">01.04 · Akun Berhasil Dibuat</h3>
+            <p class="cell-desc">Layar konfirmasi pembuatan akun berhasil dengan indikator progres otomatis.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 05</span><span class="cell-badge">Akun Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-05.svg" data-caption="Screen 05 — 01.05 · Masuk Akun Toko: Form login akun toko kosong menggunakan email/username dan password.">
+              <img src="assets/screen-05.svg" alt="01.05 · Masuk Akun Toko" loading="lazy" />
+            </button>
+            <h3 class="cell-title">01.05 · Masuk Akun Toko</h3>
+            <p class="cell-desc">Form login akun toko kosong menggunakan email/username dan password.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 06</span><span class="cell-badge">Akun Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-06.svg" data-caption="Screen 06 — 01.06 · Masuk Akun Toko (Terisi): State login terisi dengan opsi toggle tampilkan/sembunyikan kata sandi.">
+              <img src="assets/screen-06.svg" alt="01.06 · Masuk Akun Toko (Terisi)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">01.06 · Masuk Akun Toko (Terisi)</h3>
+            <p class="cell-desc">State login terisi dengan opsi toggle tampilkan/sembunyikan kata sandi.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 07</span><span class="cell-badge">Akun Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-07.svg" data-caption="Screen 07 — 01.07 · Masuk Akun (Mata Tertutup): State password tersembunyi (masked) untuk keamanan saat masuk akun toko.">
+              <img src="assets/screen-07.svg" alt="01.07 · Masuk Akun (Mata Tertutup)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">01.07 · Masuk Akun (Mata Tertutup)</h3>
+            <p class="cell-desc">State password tersembunyi (masked) untuk keamanan saat masuk akun toko.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 08</span><span class="cell-badge">Akun Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-08.svg" data-caption="Screen 08 — 01.08 · Login Berhasil · Memuat: Layar sukses login biru penuh dengan centang hijau sebelum memilih peran akses.">
+              <img src="assets/screen-08.svg" alt="01.08 · Login Berhasil · Memuat" loading="lazy" />
+            </button>
+            <h3 class="cell-title">01.08 · Login Berhasil · Memuat</h3>
+            <p class="cell-desc">Layar sukses login biru penuh dengan centang hijau sebelum memilih peran akses.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 09</span><span class="cell-badge">PIN Pemilik</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-09.svg" data-caption="Screen 09 — 02.01 · PIN Pemilik · Kosong: Pemilihan peran Pemilik Usaha dengan 4 digit PIN masih kosong.">
+              <img src="assets/screen-09.svg" alt="02.01 · PIN Pemilik · Kosong" loading="lazy" />
+            </button>
+            <h3 class="cell-title">02.01 · PIN Pemilik · Kosong</h3>
+            <p class="cell-desc">Pemilihan peran Pemilik Usaha dengan 4 digit PIN masih kosong.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 10</span><span class="cell-badge">PIN Pemilik</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-10.svg" data-caption="Screen 10 — 02.02 · PIN Pemilik · Penuh: State seluruh 4 lingkaran PIN Pemilik terisi biru sebelum verifikasi.">
+              <img src="assets/screen-10.svg" alt="02.02 · PIN Pemilik · Penuh" loading="lazy" />
+            </button>
+            <h3 class="cell-title">02.02 · PIN Pemilik · Penuh</h3>
+            <p class="cell-desc">State seluruh 4 lingkaran PIN Pemilik terisi biru sebelum verifikasi.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 11</span><span class="cell-badge">PIN Pemilik</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-11.svg" data-caption="Screen 11 — 02.03 · Masuk ke Dasbor · Memuat: Layar transisi biru muda saat memverifikasi akses menuju Dasbor Usaha.">
+              <img src="assets/screen-11.svg" alt="02.03 · Masuk ke Dasbor · Memuat" loading="lazy" />
+            </button>
+            <h3 class="cell-title">02.03 · Masuk ke Dasbor · Memuat</h3>
+            <p class="cell-desc">Layar transisi biru muda saat memverifikasi akses menuju Dasbor Usaha.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 12</span><span class="cell-badge">PIN Pemilik</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-12.svg" data-caption="Screen 12 — 02.04 · PIN Pemilik · Salah: State validasi error dengan garis merah saat PIN Pemilik tidak sesuai.">
+              <img src="assets/screen-12.svg" alt="02.04 · PIN Pemilik · Salah" loading="lazy" />
+            </button>
+            <h3 class="cell-title">02.04 · PIN Pemilik · Salah</h3>
+            <p class="cell-desc">State validasi error dengan garis merah saat PIN Pemilik tidak sesuai.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 13</span><span class="cell-badge">PIN Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-13.svg" data-caption="Screen 13 — 03.01 · Masuk Kasir · PIN Kosong: Pemilihan peran Kasir dengan keypad PIN biru lembut dan tautan Lupa PIN.">
+              <img src="assets/screen-13.svg" alt="03.01 · Masuk Kasir · PIN Kosong" loading="lazy" />
+            </button>
+            <h3 class="cell-title">03.01 · Masuk Kasir · PIN Kosong</h3>
+            <p class="cell-desc">Pemilihan peran Kasir dengan keypad PIN biru lembut dan tautan Lupa PIN.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 14</span><span class="cell-badge">PIN Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-14.svg" data-caption="Screen 14 — 03.02 · Masuk Kasir · PIN Penuh: State seluruh 4 digit PIN Kasir terisi penuh siap masuk ke shift.">
+              <img src="assets/screen-14.svg" alt="03.02 · Masuk Kasir · PIN Penuh" loading="lazy" />
+            </button>
+            <h3 class="cell-title">03.02 · Masuk Kasir · PIN Penuh</h3>
+            <p class="cell-desc">State seluruh 4 digit PIN Kasir terisi penuh siap masuk ke shift.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 15</span><span class="cell-badge">PIN Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-15.svg" data-caption="Screen 15 — 03.03 · Masuk ke Kasir · Memuat: Layar transisi memuat sebelum membuka antarmuka kasir harian.">
+              <img src="assets/screen-15.svg" alt="03.03 · Masuk ke Kasir · Memuat" loading="lazy" />
+            </button>
+            <h3 class="cell-title">03.03 · Masuk ke Kasir · Memuat</h3>
+            <p class="cell-desc">Layar transisi memuat sebelum membuka antarmuka kasir harian.</p>
+          </article>
+
+          <article class="grid-cell" data-category="auth">
+            <div class="cell-top"><span>Screen 16</span><span class="cell-badge">PIN Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-16.svg" data-caption="Screen 16 — 03.04 · Masuk Kasir · PIN Salah: State peringatan merah ketika PIN Kasir salah dimasukkan.">
+              <img src="assets/screen-16.svg" alt="03.04 · Masuk Kasir · PIN Salah" loading="lazy" />
+            </button>
+            <h3 class="cell-title">03.04 · Masuk Kasir · PIN Salah</h3>
+            <p class="cell-desc">State peringatan merah ketika PIN Kasir salah dimasukkan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 17</span><span class="cell-badge">Dasbor</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-17.svg" data-caption="Screen 17 — 04.01 · Dasbor Usaha: Ringkasan omzet harian, pengeluaran, stok menipis, dan grafik omzet 7 hari terakhir.">
+              <img src="assets/screen-17.svg" alt="04.01 · Dasbor Usaha" loading="lazy" />
+            </button>
+            <h3 class="cell-title">04.01 · Dasbor Usaha</h3>
+            <p class="cell-desc">Ringkasan omzet harian, pengeluaran, stok menipis, dan grafik omzet 7 hari terakhir.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 18</span><span class="cell-badge">Laporan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-18.svg" data-caption="Screen 18 — 04.02 · Laba · Hari ini: Laporan laba kotor, laba bersih, rumus hitung otomatis, dan laba per barang hari ini.">
+              <img src="assets/screen-18.svg" alt="04.02 · Laba · Hari ini" loading="lazy" />
+            </button>
+            <h3 class="cell-title">04.02 · Laba · Hari ini</h3>
+            <p class="cell-desc">Laporan laba kotor, laba bersih, rumus hitung otomatis, dan laba per barang hari ini.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 19</span><span class="cell-badge">Laporan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-19.svg" data-caption="Screen 19 — 04.03 · Laba · Minggu ini: Filter laporan laba periode minggu berjalan beserta rincian HPP dan biaya.">
+              <img src="assets/screen-19.svg" alt="04.03 · Laba · Minggu ini" loading="lazy" />
+            </button>
+            <h3 class="cell-title">04.03 · Laba · Minggu ini</h3>
+            <p class="cell-desc">Filter laporan laba periode minggu berjalan beserta rincian HPP dan biaya.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 20</span><span class="cell-badge">Laporan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-20.svg" data-caption="Screen 20 — 04.04 · Laba · Bulan ini: Rekapitulasi laba kotor Rp 18.400.000 dan laba bersih Rp 12.900.000 bulanan.">
+              <img src="assets/screen-20.svg" alt="04.04 · Laba · Bulan ini" loading="lazy" />
+            </button>
+            <h3 class="cell-title">04.04 · Laba · Bulan ini</h3>
+            <p class="cell-desc">Rekapitulasi laba kotor Rp 18.400.000 dan laba bersih Rp 12.900.000 bulanan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 21</span><span class="cell-badge">Laporan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-21.svg" data-caption="Screen 21 — 04.05 · Pilihan Jenis Laporan: Menu dropdown pemilihan antara Laporan Laba dan Laporan Keuangan.">
+              <img src="assets/screen-21.svg" alt="04.05 · Pilihan Jenis Laporan" loading="lazy" />
+            </button>
+            <h3 class="cell-title">04.05 · Pilihan Jenis Laporan</h3>
+            <p class="cell-desc">Menu dropdown pemilihan antara Laporan Laba dan Laporan Keuangan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 22</span><span class="cell-badge">Laporan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-22.svg" data-caption="Screen 22 — 04.06 · Laporan Keuangan Bulanan: Ringkasan uang masuk, keluar, grafik 6 bulan terakhir, serta tombol Unduh PDF &amp; Bagikan.">
+              <img src="assets/screen-22.svg" alt="04.06 · Laporan Keuangan Bulanan" loading="lazy" />
+            </button>
+            <h3 class="cell-title">04.06 · Laporan Keuangan Bulanan</h3>
+            <p class="cell-desc">Ringkasan uang masuk, keluar, grafik 6 bulan terakhir, serta tombol Unduh PDF &amp; Bagikan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 23</span><span class="cell-badge">Laporan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-23.svg" data-caption="Screen 23 — 04.07 · Laporan Keuangan Tahunan: Perbandingan keuntungan tahunan 6 tahun terakhir (2021–2026) yang mudah dipahami.">
+              <img src="assets/screen-23.svg" alt="04.07 · Laporan Keuangan Tahunan" loading="lazy" />
+            </button>
+            <h3 class="cell-title">04.07 · Laporan Keuangan Tahunan</h3>
+            <p class="cell-desc">Perbandingan keuntungan tahunan 6 tahun terakhir (2021–2026) yang mudah dipahami.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 24</span><span class="cell-badge">Dana Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-24.svg" data-caption="Screen 24 — 05.01 · Dana Operasional: Saldo dana operasional toko terpisah dari uang pribadi beserta riwayat terbaru.">
+              <img src="assets/screen-24.svg" alt="05.01 · Dana Operasional" loading="lazy" />
+            </button>
+            <h3 class="cell-title">05.01 · Dana Operasional</h3>
+            <p class="cell-desc">Saldo dana operasional toko terpisah dari uang pribadi beserta riwayat terbaru.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 25</span><span class="cell-badge">Dana Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-25.svg" data-caption="Screen 25 — 05.02 · Kategori Listrik: Pencatatan pengeluaran Dana Toko dengan chip kategori Listrik aktif.">
+              <img src="assets/screen-25.svg" alt="05.02 · Kategori Listrik" loading="lazy" />
+            </button>
+            <h3 class="cell-title">05.02 · Kategori Listrik</h3>
+            <p class="cell-desc">Pencatatan pengeluaran Dana Toko dengan chip kategori Listrik aktif.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 26</span><span class="cell-badge">Dana Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-26.svg" data-caption="Screen 26 — 05.03 · Kategori Gaji: Pencatatan pengeluaran Dana Toko untuk pembayaran gaji karyawan/kasir.">
+              <img src="assets/screen-26.svg" alt="05.03 · Kategori Gaji" loading="lazy" />
+            </button>
+            <h3 class="cell-title">05.03 · Kategori Gaji</h3>
+            <p class="cell-desc">Pencatatan pengeluaran Dana Toko untuk pembayaran gaji karyawan/kasir.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 27</span><span class="cell-badge">Dana Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-27.svg" data-caption="Screen 27 — 05.04 · Kategori Restock: Pencatatan pengeluaran Dana Toko khusus pembelian restock barang.">
+              <img src="assets/screen-27.svg" alt="05.04 · Kategori Restock" loading="lazy" />
+            </button>
+            <h3 class="cell-title">05.04 · Kategori Restock</h3>
+            <p class="cell-desc">Pencatatan pengeluaran Dana Toko khusus pembelian restock barang.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 28</span><span class="cell-badge">Dana Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-28.svg" data-caption="Screen 28 — 05.05 · Kategori Lainnya: Input keterangan kustom serta toggle Pemasukan / Pengeluaran pada kategori Lainnya.">
+              <img src="assets/screen-28.svg" alt="05.05 · Kategori Lainnya" loading="lazy" />
+            </button>
+            <h3 class="cell-title">05.05 · Kategori Lainnya</h3>
+            <p class="cell-desc">Input keterangan kustom serta toggle Pemasukan / Pengeluaran pada kategori Lainnya.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 29</span><span class="cell-badge">Dana Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-29.svg" data-caption="Screen 29 — 05.06 · Riwayat · Hapus dan Edit: State riwayat Dana Toko yang menampilkan tombol aksi cepat Hapus dan Edit.">
+              <img src="assets/screen-29.svg" alt="05.06 · Riwayat · Hapus dan Edit" loading="lazy" />
+            </button>
+            <h3 class="cell-title">05.06 · Riwayat · Hapus dan Edit</h3>
+            <p class="cell-desc">State riwayat Dana Toko yang menampilkan tombol aksi cepat Hapus dan Edit.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 30</span><span class="cell-badge">Dana Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-30.svg" data-caption="Screen 30 — 05.07 · Hapus Pencatatan: Konfirmasi penghapusan catatan dana operasional untuk mencegah salah hapus.">
+              <img src="assets/screen-30.svg" alt="05.07 · Hapus Pencatatan" loading="lazy" />
+            </button>
+            <h3 class="cell-title">05.07 · Hapus Pencatatan</h3>
+            <p class="cell-desc">Konfirmasi penghapusan catatan dana operasional untuk mencegah salah hapus.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 31</span><span class="cell-badge">Dana Toko</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-31.svg" data-caption="Screen 31 — 05.08 · Edit Pencatatan: Formulir pembaruan nominal dan kategori catatan Dana Toko yang sudah tersimpan.">
+              <img src="assets/screen-31.svg" alt="05.08 · Edit Pencatatan" loading="lazy" />
+            </button>
+            <h3 class="cell-title">05.08 · Edit Pencatatan</h3>
+            <p class="cell-desc">Formulir pembaruan nominal dan kategori catatan Dana Toko yang sudah tersimpan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 32</span><span class="cell-badge">Uang Pribadi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-32.svg" data-caption="Screen 32 — 06.01 · Dana Operasional · Uang Pribadi: Tab Uang Pribadi terpisah untuk mencatat suntikan modal atau dana pribadi pemilik.">
+              <img src="assets/screen-32.svg" alt="06.01 · Dana Operasional · Uang Pribadi" loading="lazy" />
+            </button>
+            <h3 class="cell-title">06.01 · Dana Operasional · Uang Pribadi</h3>
+            <p class="cell-desc">Tab Uang Pribadi terpisah untuk mencatat suntikan modal atau dana pribadi pemilik.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 33</span><span class="cell-badge">Uang Pribadi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-33.svg" data-caption="Screen 33 — 06.02 · Riwayat Uang Pribadi: Daftar riwayat transaksi uang pribadi dengan tombol Edit dan Hapus.">
+              <img src="assets/screen-33.svg" alt="06.02 · Riwayat Uang Pribadi" loading="lazy" />
+            </button>
+            <h3 class="cell-title">06.02 · Riwayat Uang Pribadi</h3>
+            <p class="cell-desc">Daftar riwayat transaksi uang pribadi dengan tombol Edit dan Hapus.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 34</span><span class="cell-badge">Uang Pribadi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-34.svg" data-caption="Screen 34 — 06.03 · Edit Pencatatan Uang Pribadi: Ubah keterangan, jenis pemasukan/pengeluaran, dan nominal pada Uang Pribadi.">
+              <img src="assets/screen-34.svg" alt="06.03 · Edit Pencatatan Uang Pribadi" loading="lazy" />
+            </button>
+            <h3 class="cell-title">06.03 · Edit Pencatatan Uang Pribadi</h3>
+            <p class="cell-desc">Ubah keterangan, jenis pemasukan/pengeluaran, dan nominal pada Uang Pribadi.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 35</span><span class="cell-badge">Uang Pribadi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-35.svg" data-caption="Screen 35 — 06.04 · Hapus Pencatatan Uang Pribadi: Dialog konfirmasi sebelum menghapus catatan pada tab Uang Pribadi.">
+              <img src="assets/screen-35.svg" alt="06.04 · Hapus Pencatatan Uang Pribadi" loading="lazy" />
+            </button>
+            <h3 class="cell-title">06.04 · Hapus Pencatatan Uang Pribadi</h3>
+            <p class="cell-desc">Dialog konfirmasi sebelum menghapus catatan pada tab Uang Pribadi.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 36</span><span class="cell-badge">Pengaturan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-36.svg" data-caption="Screen 36 — 07.01 · Pengaturan: Pusat menu Profil Toko, Kelola Kasir (2 kasir aktif), dan Keluar dari Akun Toko.">
+              <img src="assets/screen-36.svg" alt="07.01 · Pengaturan" loading="lazy" />
+            </button>
+            <h3 class="cell-title">07.01 · Pengaturan</h3>
+            <p class="cell-desc">Pusat menu Profil Toko, Kelola Kasir (2 kasir aktif), dan Keluar dari Akun Toko.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 37</span><span class="cell-badge">Pengaturan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-37.svg" data-caption="Screen 37 — 07.02 · Profil Toko: Halaman edit identitas toko, ganti logo, dan formulir ubah password.">
+              <img src="assets/screen-37.svg" alt="07.02 · Profil Toko" loading="lazy" />
+            </button>
+            <h3 class="cell-title">07.02 · Profil Toko</h3>
+            <p class="cell-desc">Halaman edit identitas toko, ganti logo, dan formulir ubah password.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 38</span><span class="cell-badge">Pengaturan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-38.svg" data-caption="Screen 38 — 07.03 · Profil Toko · Terisi: State form ubah password di Profil Toko setelah seluruh kolom diisi.">
+              <img src="assets/screen-38.svg" alt="07.03 · Profil Toko · Terisi" loading="lazy" />
+            </button>
+            <h3 class="cell-title">07.03 · Profil Toko · Terisi</h3>
+            <p class="cell-desc">State form ubah password di Profil Toko setelah seluruh kolom diisi.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 39</span><span class="cell-badge">Pengaturan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-39.svg" data-caption="Screen 39 — 07.04 · Profil · Password Tidak Cocok: Validasi error merah saat password baru dan konfirmasi tidak sama.">
+              <img src="assets/screen-39.svg" alt="07.04 · Profil · Password Tidak Cocok" loading="lazy" />
+            </button>
+            <h3 class="cell-title">07.04 · Profil · Password Tidak Cocok</h3>
+            <p class="cell-desc">Validasi error merah saat password baru dan konfirmasi tidak sama.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 40</span><span class="cell-badge">Pengaturan</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-40.svg" data-caption="Screen 40 — 07.05 · Profil · Password Cocok: Validasi sukses hijau saat konfirmasi password baru sudah sesuai.">
+              <img src="assets/screen-40.svg" alt="07.05 · Profil · Password Cocok" loading="lazy" />
+            </button>
+            <h3 class="cell-title">07.05 · Profil · Password Cocok</h3>
+            <p class="cell-desc">Validasi sukses hijau saat konfirmasi password baru sudah sesuai.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 41</span><span class="cell-badge">Kelola Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-41.svg" data-caption="Screen 41 — 08.01 · Kelola Kasir: Daftar akun kasir aktif (Dina &amp; Budi) dengan tombol Edit, Hapus, dan Tambah Kasir.">
+              <img src="assets/screen-41.svg" alt="08.01 · Kelola Kasir" loading="lazy" />
+            </button>
+            <h3 class="cell-title">08.01 · Kelola Kasir</h3>
+            <p class="cell-desc">Daftar akun kasir aktif (Dina &amp; Budi) dengan tombol Edit, Hapus, dan Tambah Kasir.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 42</span><span class="cell-badge">Kelola Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-42.svg" data-caption="Screen 42 — 08.02 · Tambah Kasir: Form pendaftaran kasir baru beserta validasi kecocokan password.">
+              <img src="assets/screen-42.svg" alt="08.02 · Tambah Kasir" loading="lazy" />
+            </button>
+            <h3 class="cell-title">08.02 · Tambah Kasir</h3>
+            <p class="cell-desc">Form pendaftaran kasir baru beserta validasi kecocokan password.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 43</span><span class="cell-badge">Kelola Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-43.svg" data-caption="Screen 43 — 08.03 · Edit Kasir: Ubah nama, username, atau reset password kasir terpilih serta opsi hapus.">
+              <img src="assets/screen-43.svg" alt="08.03 · Edit Kasir" loading="lazy" />
+            </button>
+            <h3 class="cell-title">08.03 · Edit Kasir</h3>
+            <p class="cell-desc">Ubah nama, username, atau reset password kasir terpilih serta opsi hapus.</p>
+          </article>
+
+          <article class="grid-cell" data-category="pemilik">
+            <div class="cell-top"><span>Screen 44</span><span class="cell-badge">Kelola Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-44.svg" data-caption="Screen 44 — 08.04 · Nonaktifkan Kasir: Konfirmasi penonaktifan kasir dengan jaminan riwayat transaksi tetap tersimpan.">
+              <img src="assets/screen-44.svg" alt="08.04 · Nonaktifkan Kasir" loading="lazy" />
+            </button>
+            <h3 class="cell-title">08.04 · Nonaktifkan Kasir</h3>
+            <p class="cell-desc">Konfirmasi penonaktifan kasir dengan jaminan riwayat transaksi tetap tersimpan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 45</span><span class="cell-badge">Shift Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-45.svg" data-caption="Screen 45 — 09.01 · Ganti Kasir Aktif: Perpindahan operator kasir antar shift dengan verifikasi PIN kasir tujuan.">
+              <img src="assets/screen-45.svg" alt="09.01 · Ganti Kasir Aktif" loading="lazy" />
+            </button>
+            <h3 class="cell-title">09.01 · Ganti Kasir Aktif</h3>
+            <p class="cell-desc">Perpindahan operator kasir antar shift dengan verifikasi PIN kasir tujuan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 46</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-46.svg" data-caption="Screen 46 — 10.01 · Tunai · Uang Pas: Transaksi pembayaran Tunai menggunakan tombol cepat Uang Pas (Kembalian Rp 0).">
+              <img src="assets/screen-46.svg" alt="10.01 · Tunai · Uang Pas" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.01 · Tunai · Uang Pas</h3>
+            <p class="cell-desc">Transaksi pembayaran Tunai menggunakan tombol cepat Uang Pas (Kembalian Rp 0).</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 47</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-47.svg" data-caption="Screen 47 — 10.02 · Tunai · 100.000 (Kurang): Validasi nominal Tunai Rp 100.000 untuk total Rp 117.000 (Kurang -Rp 17.000).">
+              <img src="assets/screen-47.svg" alt="10.02 · Tunai · 100.000 (Kurang)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.02 · Tunai · 100.000 (Kurang)</h3>
+            <p class="cell-desc">Validasi nominal Tunai Rp 100.000 untuk total Rp 117.000 (Kurang -Rp 17.000).</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 48</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-48.svg" data-caption="Screen 48 — 10.03 · Tunai · 150.000: Pembayaran Tunai Rp 150.000 dengan kalkulator otomatis kembalian Rp 33.000.">
+              <img src="assets/screen-48.svg" alt="10.03 · Tunai · 150.000" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.03 · Tunai · 150.000</h3>
+            <p class="cell-desc">Pembayaran Tunai Rp 150.000 dengan kalkulator otomatis kembalian Rp 33.000.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 49</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-49.svg" data-caption="Screen 49 — 10.04 · Tunai · 200.000: Pembayaran Tunai Rp 200.000 dengan tampilan kembalian otomatis Rp 83.000.">
+              <img src="assets/screen-49.svg" alt="10.04 · Tunai · 200.000" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.04 · Tunai · 200.000</h3>
+            <p class="cell-desc">Pembayaran Tunai Rp 200.000 dengan tampilan kembalian otomatis Rp 83.000.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 50</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-50.svg" data-caption="Screen 50 — 10.05 · QRIS · Uang Pas: Metode pembayaran non-tunai QRIS dengan nominal tepat Rp 117.000.">
+              <img src="assets/screen-50.svg" alt="10.05 · QRIS · Uang Pas" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.05 · QRIS · Uang Pas</h3>
+            <p class="cell-desc">Metode pembayaran non-tunai QRIS dengan nominal tepat Rp 117.000.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 51</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-51.svg" data-caption="Screen 51 — 10.06 · QRIS · 100.000 (Kurang): Peringatan nominal QRIS kurang dari total tagihan keranjang (-Rp 17.000).">
+              <img src="assets/screen-51.svg" alt="10.06 · QRIS · 100.000 (Kurang)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.06 · QRIS · 100.000 (Kurang)</h3>
+            <p class="cell-desc">Peringatan nominal QRIS kurang dari total tagihan keranjang (-Rp 17.000).</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 52</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-52.svg" data-caption="Screen 52 — 10.07 · QRIS · 150.000: State pembayaran QRIS dengan nominal masukan Rp 150.000.">
+              <img src="assets/screen-52.svg" alt="10.07 · QRIS · 150.000" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.07 · QRIS · 150.000</h3>
+            <p class="cell-desc">State pembayaran QRIS dengan nominal masukan Rp 150.000.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 53</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-53.svg" data-caption="Screen 53 — 10.08 · QRIS · 200.000: State pembayaran QRIS dengan nominal masukan Rp 200.000.">
+              <img src="assets/screen-53.svg" alt="10.08 · QRIS · 200.000" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.08 · QRIS · 200.000</h3>
+            <p class="cell-desc">State pembayaran QRIS dengan nominal masukan Rp 200.000.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 54</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-54.svg" data-caption="Screen 54 — 10.09 · Transfer · Uang Pas: Metode pembayaran Transfer bank dengan nominal tepat Rp 117.000.">
+              <img src="assets/screen-54.svg" alt="10.09 · Transfer · Uang Pas" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.09 · Transfer · Uang Pas</h3>
+            <p class="cell-desc">Metode pembayaran Transfer bank dengan nominal tepat Rp 117.000.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 55</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-55.svg" data-caption="Screen 55 — 10.10 · Transfer · 100.000 (Kurang): Validasi nominal Transfer kurang (-Rp 17.000) sebelum transaksi disimpan.">
+              <img src="assets/screen-55.svg" alt="10.10 · Transfer · 100.000 (Kurang)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.10 · Transfer · 100.000 (Kurang)</h3>
+            <p class="cell-desc">Validasi nominal Transfer kurang (-Rp 17.000) sebelum transaksi disimpan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 56</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-56.svg" data-caption="Screen 56 — 10.11 · Transfer · 150.000: State pembayaran Transfer dengan nominal masukan Rp 150.000.">
+              <img src="assets/screen-56.svg" alt="10.11 · Transfer · 150.000" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.11 · Transfer · 150.000</h3>
+            <p class="cell-desc">State pembayaran Transfer dengan nominal masukan Rp 150.000.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 57</span><span class="cell-badge">Transaksi</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-57.svg" data-caption="Screen 57 — 10.12 · Transfer · 200.000: State pembayaran Transfer dengan nominal masukan Rp 200.000.">
+              <img src="assets/screen-57.svg" alt="10.12 · Transfer · 200.000" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.12 · Transfer · 200.000</h3>
+            <p class="cell-desc">State pembayaran Transfer dengan nominal masukan Rp 200.000.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 58</span><span class="cell-badge">Keranjang</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-58.svg" data-caption="Screen 58 — 10.13 · Edit Barang: Formulir ubah harga, jumlah, dan catatan item yang ada di keranjang kasir.">
+              <img src="assets/screen-58.svg" alt="10.13 · Edit Barang" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.13 · Edit Barang</h3>
+            <p class="cell-desc">Formulir ubah harga, jumlah, dan catatan item yang ada di keranjang kasir.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 59</span><span class="cell-badge">Keranjang</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-59.svg" data-caption="Screen 59 — 10.14 · Tambah Barang Manual: Input barang non-katalog langsung ke keranjang tanpa mengubah master stok.">
+              <img src="assets/screen-59.svg" alt="10.14 · Tambah Barang Manual" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.14 · Tambah Barang Manual</h3>
+            <p class="cell-desc">Input barang non-katalog langsung ke keranjang tanpa mengubah master stok.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 60</span><span class="cell-badge">Keranjang</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-60.svg" data-caption="Screen 60 — 10.15 · Hapus Barang: Konfirmasi hapus barang dari keranjang beserta pratinjau total baru.">
+              <img src="assets/screen-60.svg" alt="10.15 · Hapus Barang" loading="lazy" />
+            </button>
+            <h3 class="cell-title">10.15 · Hapus Barang</h3>
+            <p class="cell-desc">Konfirmasi hapus barang dari keranjang beserta pratinjau total baru.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 61</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-61.svg" data-caption="Screen 61 — 11.01 · Hari ini · Sesi 1: Rincian penerimaan Tunai &amp; Non-Tunai untuk Sesi 1 hari berjalan.">
+              <img src="assets/screen-61.svg" alt="11.01 · Hari ini · Sesi 1" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.01 · Hari ini · Sesi 1</h3>
+            <p class="cell-desc">Rincian penerimaan Tunai &amp; Non-Tunai untuk Sesi 1 hari berjalan.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 62</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-62.svg" data-caption="Screen 62 — 11.02 · Hari ini · Sesi 2: Rincian transaksi &amp; total penerimaan kas untuk Sesi 2 hari ini.">
+              <img src="assets/screen-62.svg" alt="11.02 · Hari ini · Sesi 2" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.02 · Hari ini · Sesi 2</h3>
+            <p class="cell-desc">Rincian transaksi &amp; total penerimaan kas untuk Sesi 2 hari ini.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 63</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-63.svg" data-caption="Screen 63 — 11.03 · Hari ini · Sesi 3: Rekapitulasi transaksi Sesi 3 hari ini lengkap dengan tombol Unduh Rekap.">
+              <img src="assets/screen-63.svg" alt="11.03 · Hari ini · Sesi 3" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.03 · Hari ini · Sesi 3</h3>
+            <p class="cell-desc">Rekapitulasi transaksi Sesi 3 hari ini lengkap dengan tombol Unduh Rekap.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 64</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-64.svg" data-caption="Screen 64 — 11.04 · Kemarin · Sesi 1: Peninjauan arsip penerimaan kas Sesi 1 pada tab Kemarin.">
+              <img src="assets/screen-64.svg" alt="11.04 · Kemarin · Sesi 1" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.04 · Kemarin · Sesi 1</h3>
+            <p class="cell-desc">Peninjauan arsip penerimaan kas Sesi 1 pada tab Kemarin.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 65</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-65.svg" data-caption="Screen 65 — 11.05 · Kemarin · Sesi 2: Peninjauan arsip penerimaan kas Sesi 2 pada hari sebelumnya.">
+              <img src="assets/screen-65.svg" alt="11.05 · Kemarin · Sesi 2" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.05 · Kemarin · Sesi 2</h3>
+            <p class="cell-desc">Peninjauan arsip penerimaan kas Sesi 2 pada hari sebelumnya.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 66</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-66.svg" data-caption="Screen 66 — 11.06 · Kemarin · Sesi 3: Peninjauan arsip penerimaan kas Sesi 3 pada hari sebelumnya.">
+              <img src="assets/screen-66.svg" alt="11.06 · Kemarin · Sesi 3" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.06 · Kemarin · Sesi 3</h3>
+            <p class="cell-desc">Peninjauan arsip penerimaan kas Sesi 3 pada hari sebelumnya.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 67</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-67.svg" data-caption="Screen 67 — 11.07 · Tanggal Terpilih · Sesi 1: Tampilan riwayat kas Sesi 1 berdasarkan tanggal pilihan dari kalender.">
+              <img src="assets/screen-67.svg" alt="11.07 · Tanggal Terpilih · Sesi 1" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.07 · Tanggal Terpilih · Sesi 1</h3>
+            <p class="cell-desc">Tampilan riwayat kas Sesi 1 berdasarkan tanggal pilihan dari kalender.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 68</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-68.svg" data-caption="Screen 68 — 11.08 · Tanggal Terpilih · Sesi 2: Tampilan riwayat kas Sesi 2 berdasarkan tanggal pilihan dari kalender.">
+              <img src="assets/screen-68.svg" alt="11.08 · Tanggal Terpilih · Sesi 2" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.08 · Tanggal Terpilih · Sesi 2</h3>
+            <p class="cell-desc">Tampilan riwayat kas Sesi 2 berdasarkan tanggal pilihan dari kalender.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 69</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-69.svg" data-caption="Screen 69 — 11.09 · Tanggal Terpilih · Sesi 3: Tampilan riwayat kas Sesi 3 berdasarkan tanggal pilihan dari kalender.">
+              <img src="assets/screen-69.svg" alt="11.09 · Tanggal Terpilih · Sesi 3" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.09 · Tanggal Terpilih · Sesi 3</h3>
+            <p class="cell-desc">Tampilan riwayat kas Sesi 3 berdasarkan tanggal pilihan dari kalender.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 70</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-70.svg" data-caption="Screen 70 — 11.10 · Pilih Tanggal · 1 Nov: Kalender interaktif November 2026 dengan tanggal 1 November terpilih.">
+              <img src="assets/screen-70.svg" alt="11.10 · Pilih Tanggal · 1 Nov" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.10 · Pilih Tanggal · 1 Nov</h3>
+            <p class="cell-desc">Kalender interaktif November 2026 dengan tanggal 1 November terpilih.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 71</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-71.svg" data-caption="Screen 71 — 11.11 · Pilih Tanggal · 2 Nov: Kalender interaktif dengan tanggal 2 November terpilih untuk filter riwayat.">
+              <img src="assets/screen-71.svg" alt="11.11 · Pilih Tanggal · 2 Nov" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.11 · Pilih Tanggal · 2 Nov</h3>
+            <p class="cell-desc">Kalender interaktif dengan tanggal 2 November terpilih untuk filter riwayat.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 72</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-72.svg" data-caption="Screen 72 — 11.12 · Pilih Tanggal · 3 Nov: Kalender interaktif dengan tanggal 3 November terpilih.">
+              <img src="assets/screen-72.svg" alt="11.12 · Pilih Tanggal · 3 Nov" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.12 · Pilih Tanggal · 3 Nov</h3>
+            <p class="cell-desc">Kalender interaktif dengan tanggal 3 November terpilih.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 73</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-73.svg" data-caption="Screen 73 — 11.13 · Tanggal Mendatang (1 Nov): Validasi error merah saat mencoba memilih tanggal mendatang dari acuan 1 Nov.">
+              <img src="assets/screen-73.svg" alt="11.13 · Tanggal Mendatang (1 Nov)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.13 · Tanggal Mendatang (1 Nov)</h3>
+            <p class="cell-desc">Validasi error merah saat mencoba memilih tanggal mendatang dari acuan 1 Nov.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 74</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-74.svg" data-caption="Screen 74 — 11.14 · Tanggal Mendatang (2 Nov): Validasi error merah saat memilih tanggal mendatang dari acuan 2 Nov.">
+              <img src="assets/screen-74.svg" alt="11.14 · Tanggal Mendatang (2 Nov)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.14 · Tanggal Mendatang (2 Nov)</h3>
+            <p class="cell-desc">Validasi error merah saat memilih tanggal mendatang dari acuan 2 Nov.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 75</span><span class="cell-badge">Riwayat Kas</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-75.svg" data-caption="Screen 75 — 11.15 · Tanggal Mendatang (3 Nov): Validasi error merah mencegah filter riwayat kas pada tanggal mendatang.">
+              <img src="assets/screen-75.svg" alt="11.15 · Tanggal Mendatang (3 Nov)" loading="lazy" />
+            </button>
+            <h3 class="cell-title">11.15 · Tanggal Mendatang (3 Nov)</h3>
+            <p class="cell-desc">Validasi error merah mencegah filter riwayat kas pada tanggal mendatang.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 76</span><span class="cell-badge">Tutup Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-76.svg" data-caption="Screen 76 — 12.01 · Tutup Kasir: Input uang tunai fisik di laci, deteksi selisih otomatis (-Rp 20.000), dan alasan selisih.">
+              <img src="assets/screen-76.svg" alt="12.01 · Tutup Kasir" loading="lazy" />
+            </button>
+            <h3 class="cell-title">12.01 · Tutup Kasir</h3>
+            <p class="cell-desc">Input uang tunai fisik di laci, deteksi selisih otomatis (-Rp 20.000), dan alasan selisih.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 77</span><span class="cell-badge">Tutup Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-77.svg" data-caption="Screen 77 — 12.02 · Konfirmasi Tutup Kasir: Ringkasan verifikasi akhir sebelum mengunci sesi kasir beserta catatan selisih.">
+              <img src="assets/screen-77.svg" alt="12.02 · Konfirmasi Tutup Kasir" loading="lazy" />
+            </button>
+            <h3 class="cell-title">12.02 · Konfirmasi Tutup Kasir</h3>
+            <p class="cell-desc">Ringkasan verifikasi akhir sebelum mengunci sesi kasir beserta catatan selisih.</p>
+          </article>
+
+          <article class="grid-cell" data-category="kasir">
+            <div class="cell-top"><span>Screen 78</span><span class="cell-badge">Tutup Kasir</span></div>
+            <button class="cell-shot" type="button" data-lightbox="assets/screen-78.svg" data-caption="Screen 78 — 12.03 · Kasir Ditutup: Status Sesi 3 berhasil ditutup lengkap dengan tombol Lihat Riwayat &amp; Masuk Kasir.">
+              <img src="assets/screen-78.svg" alt="12.03 · Kasir Ditutup" loading="lazy" />
+            </button>
+            <h3 class="cell-title">12.03 · Kasir Ditutup</h3>
+            <p class="cell-desc">Status Sesi 3 berhasil ditutup lengkap dengan tombol Lihat Riwayat &amp; Masuk Kasir.</p>
+          </article>
+        </div>
+
+        <!-- Embedded Interactive Figma Prototype -->
+        <div id="prototipe" class="block-head sub-block-head">
+          <h3 class="block-title block-title--sub">Uji Coba <em>Prototipe Interaktif</em> Figma.</h3>
+          <p class="block-lead">
+            Anda dapat mencoba langsung alur 78 frame Cashieryn (mulai dari On Boarding, Daftar/Masuk Toko, PIN Pemilik/Kasir, Dasbor Usaha, Dana Operasional, hingga Tutup Kasir) pada jendela Figma di bawah ini.
+          </p>
+        </div>
+
+        <div class="figma-embed-box">
+          <div class="figma-frame-wrap">
+            <iframe
+              title="Prototipe Interaktif Cashieryn di Figma"
+              src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FCLqol2wwkQ0I2tN4CburuG%2F254311042_Muhammad-Zidni-Fahma-Nabbaha%3Fnode-id%3D124-257%26starting-point-node-id%3D124%253A257%26scaling%3Dscale-down%26content-scaling%3Dfixed%26show-proto-sidebar%3D0"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+          <div class="figma-actions">
+            <a class="btn-solid" href="https://www.figma.com/proto/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=124-257&starting-point-node-id=124%3A257&scaling=scale-down&content-scaling=fixed" target="_blank" rel="noopener noreferrer">
+              Buka Prototipe Layar Penuh ↗
+            </a>
+            <a class="btn-outline" href="https://www.figma.com/design/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=204-276&t=ckNvgEB9N3t4s7UZ-0" target="_blank" rel="noopener noreferrer">
+              Buka File Desain Figma (node 204-276) ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="draw-rule"></div>
+
+    <!-- 06 / Test & Iterasi -->
+    <section id="test">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-bar-num">06 /</span>
+          <span>Test &amp; Iterasi</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h2 class="block-title">Validasi alur &amp; <em>penyempurnaan</em> desain.</h2>
+          <p class="block-lead">
+            Pengujian dilakukan dengan menelusuri seluruh state (kosong, terisi, salah PIN, kurang bayar, tanggal mendatang, hingga konfirmasi hapus &amp; tutup kasir) untuk memastikan setiap alur bebas jalan buntu.
+          </p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-cell">
+            <div class="metric-val">78</div>
+            <div class="metric-lbl">Frame High-Fidelity Lengkap</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">12</div>
+            <div class="metric-lbl">Modul Alur Terintegrasi</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">2</div>
+            <div class="metric-lbl">Peran (Pemilik &amp; Kasir)</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">41+</div>
+            <div class="metric-lbl">Layar Wireflow Fondasi</div>
+          </div>
+        </div>
+
+        <div class="revision-table-wrap">
+          <table class="revision-table">
+            <thead>
+              <tr>
+                <th>Aspek / Temuan Pengujian</th>
+                <th>Sebelum Revisi</th>
+                <th>Sesudah Revisi</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Pemisahan Hak Akses &amp; State Error PIN</strong></td>
+                <td>Akses pemilik dan kasir belum memiliki umpan balik kesalahan PIN maupun transisi memuat yang jelas.</td>
+                <td>Ditambahkan toggle peran <strong>Kasir | Pemilik Usaha</strong>, state <strong>PIN Salah</strong>, dan layar transisi memuat (<code>02.03</code>, <code>03.03</code>).</td>
+                <td><span class="status-pill">Sudah Direvisi</span></td>
+              </tr>
+              <tr>
+                <td><strong>Dana Toko vs Uang Pribadi</strong></td>
+                <td>Pengeluaran toko dan tambahan modal pemilik berisiko tercampur di satu catatan kas.</td>
+                <td>Modul <strong>Dana Operasional</strong> dipisah tegas menjadi grup <code>05 · Dana Toko</code> (8 state) dan <code>06 · Uang Pribadi</code> (4 state).</td>
+                <td><span class="status-pill">Sudah Direvisi</span></td>
+              </tr>
+              <tr>
+                <td><strong>Validasi Nominal Kurang &amp; Tanggal Mendatang</strong></td>
+                <td>Belum ada peringatan saat nominal bayar Tunai/QRIS/Transfer kurang atau memilih tanggal masa depan.</td>
+                <td>Dilengkapi state <code>Kurang -Rp 17.000</code> (<code>10.02/06/10</code>) dan error <strong>Tanggal Mendatang</strong> (<code>11.13–11.15</code>).</td>
+                <td><span class="status-pill">Sudah Direvisi</span></td>
+              </tr>
+              <tr>
+                <td><strong>Transparansi Selisih Tutup Kasir</strong></td>
+                <td>Kasir hanya melihat total penjualan tanpa peringatan selisih uang tunai fisik di laci.</td>
+                <td>Ditambahkan alert selisih <code>12.01</code>, halaman konfirmasi <code>12.02</code>, dan rekap tutup sesi <code>12.03</code>.</td>
+                <td><span class="status-pill">Sudah Direvisi</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="draw-rule"></div>
+
+    <!-- 07 / Refleksi & Hasil Akhir -->
+    <section id="refleksi">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-bar-num">07 /</span>
+          <span>Refleksi &amp; Hasil Akhir</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h2 class="block-title">Refleksi &amp; hasil <em>akhir.</em></h2>
+          <p class="block-lead">
+            Rangkuman capaian perancangan Cashieryn dan pembelajaran utama selama menerapkan metode Design Thinking.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-cell">
+            <div class="principle-num">01 / Ringkasan Hasil</div>
+            <h3>Sistem Kasir UMKM 78 Frame yang Sinkron</h3>
+            <p>
+              Cashieryn menyatukan transaksi kasir, pemotongan stok otomatis, laporan laba bersih, serta pengelolaan dana operasional dalam sistem desain biru–putih yang konsisten.
+            </p>
+          </div>
+          <div class="principle-cell">
+            <div class="principle-num">02 / Contoh Perubahan Desain</div>
+            <h3>Cakupan Edge-Case yang Lengkap</h3>
+            <p>
+              Setiap alur tidak hanya merancang kondisi ideal, tetapi juga state error (PIN salah, password tidak cocok, kurang bayar, tanggal mendatang) hingga konfirmasi tutup kasir.
+            </p>
+          </div>
+          <div class="principle-cell">
+            <div class="principle-num">03 / Pengembangan Lanjutan</div>
+            <h3>Peringatan Kedaluwarsa &amp; Cetak Struk</h3>
+            <p>
+              Tahap berikutnya dapat memperluas fitur pengingat tanggal kedaluwarsa otomatis dan koneksi langsung printer struk termal Bluetooth.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cell">
+            <h3>Tautan Lengkap Proyek Cashieryn</h3>
+            <p>
+              Seluruh papan riset Design Thinking, wireflow Kelompok 1, UI Kit biru–putih, dan prototipe 78 frame tersedia untuk ditinjau langsung di Figma.
+            </p>
+          </div>
+          <div class="contact-cell">
+            <div class="contact-actions">
+              <a class="btn-solid" href="https://www.figma.com/design/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=204-276&t=ckNvgEB9N3t4s7UZ-0" target="_blank" rel="noopener noreferrer">
+                Prototipe &amp; UI Kit Figma ↗
+              </a>
+              <a class="btn-outline" href="https://www.figma.com/design/g8fvB92a8wt4r4fq7ASH78/KELOMPOK-1-JOS-GANDOS?node-id=0-1&p=f&t=7ktqLFgldsdJzIi6-0" target="_blank" rel="noopener noreferrer">
+                File Riset Design Thinking ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Cashieryn · Muhammad Zidni Fahma Nabbaha (254311042) — TRPL Semester 3</span>
+      <span>Proyek UAS Perancangan UI/UX · Dosen: Rahmania Kumalasari, S.Kom., M.Kom.</span>
+    </footer>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau gambar diperbesar" hidden>
+    <div class="lightbox-inner">
+      <div class="lightbox-stage" id="lightbox-stage">
+        <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <span id="lightbox-caption"></span>
+        <div class="lightbox-btns">
+          <button class="lb-btn" id="lightbox-zoom-out" type="button" aria-label="Perkecil gambar">−</button>
+          <span id="lightbox-zoom-pct">100%</span>
+          <button class="lb-btn" id="lightbox-zoom-in" type="button" aria-label="Perbesar gambar">+</button>
+          <button class="lb-btn" id="lightbox-reset" type="button">Reset</button>
+          <button class="lb-btn" id="lightbox-close" type="button">Tutup (ESC)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <defs>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+    </style>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="#F8FAFF"/>
+  <rect x="1" y="1" width="388" height="842" rx="34" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+<text x="24" y="30" font-size="11" font-weight="700" fill="#0B2A6F">09:41</text>
+<rect x="148" y="14" width="94" height="22" rx="11" fill="#0B2A6F"/>
+<text x="366" y="30" text-anchor="end" font-size="10.5" font-weight="600" fill="#4B6CB7">Sinyal • 100%</text>
+<g>
+      <rect x="40" y="134" width="42" height="42" rx="10.1" fill="#1D4ED8"/>
+      <path d="M 70.1 146.8 A 12.6 12.6 0 1 0 70.1 163.2" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round"/>
+      <rect x="57.2" y="155.8" width="2.5" height="5.0" rx="1.5" fill="#FFFFFF"/>
+      <rect x="60.6" y="153.3" width="2.5" height="7.6" rx="1.5" fill="#FFFFFF"/>
+      <rect x="63.9" y="150.8" width="2.5" height="10.1" rx="1.5" fill="#FFFFFF"/>
+    </g>
+    <text x="24" y="76" font-size="22" font-weight="800" fill="#0B2A6F">Pengaturan</text>
+    <text x="24" y="96" font-size="12" fill="#4B6CB7">Kasir Toko · Mas Zidni</text>
+    <circle cx="348" cy="76" r="18" fill="#DBEAFE"/><text x="348" y="81" text-anchor="middle" font-size="12" font-weight="800" fill="#1D4ED8">MZ</text>
+    <rect x="24" y="116" width="342" height="78" rx="16" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="96" y="150" font-size="15" font-weight="800" fill="#0B2A6F">Kasir Toko</text><text x="96" y="170" font-size="12" fill="#4B6CB7">Pemilik: Mas Zidni</text>
+    <rect x="296" y="138" width="54" height="32" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/><text x="323" y="159" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">Edit</text>
+    <text x="24" y="226" font-size="11.5" font-weight="800" fill="#4B6CB7">AKUN &amp; TOKO</text>
+    <rect x="24" y="240" width="342" height="114" rx="16" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="42" y="274" font-size="14" font-weight="700" fill="#0B2A6F">Profil Toko</text><text x="346" y="274" text-anchor="end" font-size="14" fill="#4B6CB7">›</text>
+    <line x1="42" y1="296" x2="348" y2="296" stroke="#DBEAFE"/>
+    <text x="42" y="324" font-size="14" font-weight="700" fill="#0B2A6F">Kelola Kasir</text><text x="346" y="324" text-anchor="end" font-size="14" fill="#4B6CB7">›</text>
+    <text x="42" y="342" font-size="11.5" fill="#4B6CB7">Dina, Budi · 2 kasir aktif</text>
+    <rect x="24" y="676" width="342" height="44" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.4"/>
+    <text x="195" y="703" text-anchor="middle" font-size="13.5" font-weight="700" fill="#DC2626">Keluar dari Akun Toko</text>
+    
+<rect x="2" y="772" width="386" height="68" fill="#FFFFFF"/>
+<line x1="2" y1="772" x2="388" y2="772" stroke="#DBEAFE" stroke-width="1.5"/>
+<circle cx="50" cy="792" r="5" fill="#64748B"/>
+<text x="50" y="819" text-anchor="middle" font-size="10.5" font-weight="500" fill="#64748B">Beranda</text>
+<circle cx="146" cy="792" r="5" fill="#64748B"/>
+<text x="146" y="819" text-anchor="middle" font-size="10.5" font-weight="500" fill="#64748B">Laporan</text>
+<circle cx="242" cy="792" r="5" fill="#64748B"/>
+<text x="242" y="819" text-anchor="middle" font-size="10.5" font-weight="500" fill="#64748B">Dana</text>
+<rect x="316" y="780" width="44" height="24" rx="12" fill="#EFF6FF"/>
+<circle cx="338" cy="792" r="5" fill="#1D4ED8"/>
+<text x="338" y="819" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">Pengaturan</text>
+</svg>

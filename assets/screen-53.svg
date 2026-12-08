@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <defs>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+    </style>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="#F8FAFF"/>
+  <rect x="1" y="1" width="388" height="842" rx="34" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+<text x="24" y="30" font-size="11" font-weight="700" fill="#0B2A6F">09:41</text>
+<rect x="148" y="14" width="94" height="22" rx="11" fill="#0B2A6F"/>
+<text x="366" y="30" text-anchor="end" font-size="10.5" font-weight="600" fill="#4B6CB7">Sinyal • 100%</text>
+
+    <text x="24" y="76" font-size="22" font-weight="800" fill="#0B2A6F">Kasir</text>
+    <text x="366" y="76" text-anchor="end" font-size="11.5" fill="#4B6CB7">Sesi 3 · Dina</text>
+    <rect x="24" y="92" width="166" height="34" rx="10" fill="#FFFFFF" stroke="#BFDBFE"/><text x="107" y="113" text-anchor="middle" font-size="12" font-weight="700" fill="#0B2A6F">Riwayat Kas</text>
+    <rect x="200" y="92" width="166" height="34" rx="10" fill="#FFFFFF" stroke="#BFDBFE"/><text x="283" y="113" text-anchor="middle" font-size="12" font-weight="700" fill="#0B2A6F">Tutup Kasir</text>
+    <rect x="24" y="138" width="256" height="38" rx="12" fill="#FFFFFF" stroke="#BFDBFE"/><text x="40" y="162" font-size="12" fill="#64748B">Cari atau scan barang</text>
+    <rect x="288" y="138" width="78" height="38" rx="12" fill="#1D4ED8"/><text x="327" y="162" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">Scan</text>
+    <text x="24" y="204" font-size="14" font-weight="800" fill="#0B2A6F">Keranjang (3 barang)</text>
+    <rect x="284" y="186" width="82" height="26" rx="13" fill="#EFF6FF" stroke="#BFDBFE"/><text x="325" y="203" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">+ Tambah</text>
+    <rect x="24" y="246" width="342" height="68" rx="14" fill="#FFFFFF" stroke="#BFDBFE"/><text x="38" y="268" font-size="13" font-weight="700" fill="#0B2A6F">Beras 5 kg</text><text x="352" y="268" text-anchor="end" font-size="13" font-weight="700" fill="#0B2A6F">Rp 68.000</text><text x="38" y="284" font-size="10.5" fill="#4B6CB7">Stok 24 jadi 23</text><rect x="38" y="291" width="72" height="18" rx="9" fill="#EFF6FF"/><text x="74" y="303" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">-  1  +</text><rect x="246" y="289" width="46" height="20" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/><text x="269" y="303" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8">Edit</text><rect x="298" y="289" width="54" height="20" rx="6" fill="#FEE2E2" stroke="#FECACA"/><text x="325" y="303" text-anchor="middle" font-size="10" font-weight="700" fill="#DC2626">Hapus</text><rect x="24" y="324" width="342" height="68" rx="14" fill="#FFFFFF" stroke="#BFDBFE"/><text x="38" y="346" font-size="13" font-weight="700" fill="#0B2A6F">Minyak goreng 1 L</text><text x="352" y="346" text-anchor="end" font-size="13" font-weight="700" fill="#0B2A6F">Rp 32.000</text><text x="38" y="362" font-size="10.5" fill="#4B6CB7">Stok 42 jadi 40</text><rect x="38" y="369" width="72" height="18" rx="9" fill="#EFF6FF"/><text x="74" y="381" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">-  2  +</text><rect x="246" y="367" width="46" height="20" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/><text x="269" y="381" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8">Edit</text><rect x="298" y="367" width="54" height="20" rx="6" fill="#FEE2E2" stroke="#FECACA"/><text x="325" y="381" text-anchor="middle" font-size="10" font-weight="700" fill="#DC2626">Hapus</text><rect x="24" y="402" width="342" height="68" rx="14" fill="#FFFFFF" stroke="#BFDBFE"/><text x="38" y="424" font-size="13" font-weight="700" fill="#0B2A6F">Gula 1 kg</text><text x="352" y="424" text-anchor="end" font-size="13" font-weight="700" fill="#0B2A6F">Rp 17.000</text><text x="38" y="440" font-size="10.5" fill="#4B6CB7">Stok 16 jadi 15</text><rect x="38" y="447" width="72" height="18" rx="9" fill="#EFF6FF"/><text x="74" y="459" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">-  1  +</text><rect x="246" y="445" width="46" height="20" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/><text x="269" y="459" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8">Edit</text><rect x="298" y="445" width="54" height="20" rx="6" fill="#FEE2E2" stroke="#FECACA"/><text x="325" y="459" text-anchor="middle" font-size="10" font-weight="700" fill="#DC2626">Hapus</text>
+    <text x="24" y="504" font-size="14" font-weight="800" fill="#0B2A6F">Total</text><text x="366" y="504" text-anchor="end" font-size="15.5" font-weight="800" fill="#0B2A6F">Rp 117.000</text>
+    <rect x="24" y="518" width="342" height="36" rx="12" fill="#DBEAFE"/>
+    <rect x="140" y="522" width="110" height="28" rx="9" fill="#1D4ED8"/>
+    <text x="83" y="541" text-anchor="middle" font-size="12" font-weight="700" fill="#4B6CB7">Tunai</text>
+    <text x="195" y="541" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">QRIS</text>
+    <text x="307" y="541" text-anchor="middle" font-size="12" font-weight="700" fill="#4B6CB7">Transfer</text>
+    <rect x="24" y="564" width="342" height="42" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5"/>
+    <text x="38" y="590" font-size="11.5" fill="#4B6CB7">Nominal diterima (QRIS)</text>
+    <text x="352" y="590" text-anchor="end" font-size="14" font-weight="800" fill="#0B2A6F">Rp 200.000</text>
+    <rect x="24" y="616" width="78" height="28" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/><text x="63.0" y="634" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">Uang pas</text><rect x="110" y="616" width="80" height="28" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/><text x="150.0" y="634" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">100.000</text><rect x="198" y="616" width="80" height="28" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/><text x="238.0" y="634" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">150.000</text><rect x="286" y="616" width="80" height="28" rx="14" fill="#1D4ED8" stroke="#BFDBFE"/><text x="326.0" y="634" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">200.000</text>
+    <rect x="24" y="656" width="342" height="52" rx="14" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.2"/>
+    <text x="40" y="687" font-size="12" font-weight="700" fill="#15803D">Kembalian · Otomatis</text>
+    <text x="350" y="689" text-anchor="end" font-size="18" font-weight="800" fill="#15803D">Rp 83.000</text>
+    <rect x="24" y="758" width="342" height="46" rx="14" fill="#1D4ED8"/><text x="195" y="786" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Selesai Transaksi</text>
+    
+</svg>

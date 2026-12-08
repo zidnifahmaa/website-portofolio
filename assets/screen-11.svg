@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <defs>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+    </style>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="#F8FAFF"/>
+  <rect x="1" y="1" width="388" height="842" rx="34" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+<rect x="148" y="14" width="94" height="22" rx="11" fill="#04102D"/>
+<g>
+      <rect x="161" y="294" width="68" height="68" rx="16.3" fill="#1D4ED8"/>
+      <path d="M 209.7 314.7 A 20.4 20.4 0 1 0 209.7 341.3" fill="none" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round"/>
+      <rect x="188.9" y="329.4" width="4.1" height="8.2" rx="1.5" fill="#FFFFFF"/>
+      <rect x="194.3" y="325.3" width="4.1" height="12.2" rx="1.5" fill="#FFFFFF"/>
+      <rect x="199.8" y="321.2" width="4.1" height="16.3" rx="1.5" fill="#FFFFFF"/>
+    </g>
+    <text x="195" y="396" text-anchor="middle" font-size="24" font-weight="800" fill="#0B2A6F">Cashie<tspan fill="#2563EB">ryn</tspan></text>
+    <text x="195" y="424" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">Kelola Transaksi Lebih Cepat &amp; Cerdas</text>
+    <text x="195" y="446" text-anchor="middle" font-size="12" fill="#4B6CB7">Solusi Kasir Digital Modern untuk Bisnis Anda</text>
+    <rect x="95" y="484" width="200" height="8" rx="4" fill="#DBEAFE"/>
+    <rect x="95" y="484" width="136" height="8" rx="4" fill="#1D4ED8"/>
+    <text x="195" y="514" text-anchor="middle" font-size="12" font-weight="600" fill="#0B2A6F">Masuk ke dasbor usaha...</text>
+    
+</svg>

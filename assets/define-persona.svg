@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <style>
+      text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif; }
+    </style>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="1160" height="680" rx="22" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+<text x="48" y="66" font-size="25" font-weight="800" fill="#0B2A6F">User Persona — 4 Profil Pemilik UMKM</text>
+<text x="48" y="92" font-size="13.5" fill="#4B6CB7">Karakteristik, tujuan utama (Goals), dan kendala operasional (Pain Points) responden riset Cashieryn</text>
+<rect x="48" y="118" width="540" height="262" rx="18" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+<circle cx="92" cy="162" r="24" fill="#1D4ED8"/>
+<text x="92" y="168" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">AA</text>
+<text x="130" y="156" font-size="16" font-weight="800" fill="#0B2A6F">Annas Ahmad &#x27;Azizi</text>
+<text x="130" y="176" font-size="12" font-weight="600" fill="#2563EB">19 Th · Pemilik Angkringan MAZZAM · Ponorogo, Jawa Timur</text>
+<rect x="68" y="202" width="500" height="74" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+<text x="82" y="222" font-size="11" font-weight="800" fill="#15803D">TUJUAN (GOALS)</text>
+<text x="82" y="242" font-size="12" fill="#0B2A6F">Efisiensi hitung stok &amp; penjualan, notif stok menipis, transaksi</text>
+<text x="82" y="259" font-size="12" fill="#0B2A6F">QRIS lancar.</text>
+<rect x="68" y="288" width="500" height="74" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+<text x="82" y="308" font-size="11" font-weight="800" fill="#B91C1C">KENDALA (PAIN POINTS)</text>
+<text x="82" y="328" font-size="12" fill="#0B2A6F">Ketidakpastian sisa stok, pencarian menu lambat, koneksi</text>
+<text x="82" y="345" font-size="12" fill="#0B2A6F">QRIS/e-wallet.</text>
+<rect x="608" y="118" width="540" height="262" rx="18" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+<circle cx="652" cy="162" r="24" fill="#1D4ED8"/>
+<text x="652" y="168" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">ID</text>
+<text x="690" y="156" font-size="16" font-weight="800" fill="#0B2A6F">Inova Dwi</text>
+<text x="690" y="176" font-size="12" font-weight="600" fill="#2563EB">22 Th · Pemilik Toko Sakura Beauty · Dolopo, Kab. Madiun</text>
+<rect x="628" y="202" width="500" height="74" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+<text x="642" y="222" font-size="11" font-weight="800" fill="#15803D">TUJUAN (GOALS)</text>
+<text x="642" y="242" font-size="12" fill="#0B2A6F">Pencatatan stok otomatis, pantau keuangan harian, cek laba rugi</text>
+<text x="642" y="259" font-size="12" fill="#0B2A6F">bulanan.</text>
+<rect x="628" y="288" width="500" height="74" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+<text x="642" y="308" font-size="11" font-weight="800" fill="#B91C1C">KENDALA (PAIN POINTS)</text>
+<text x="642" y="328" font-size="12" fill="#0B2A6F">Catat buku manual lambat, kurang teliti cek barang, barang</text>
+<text x="642" y="345" font-size="12" fill="#0B2A6F">kedaluwarsa terlewat.</text>
+<rect x="48" y="400" width="540" height="262" rx="18" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+<circle cx="92" cy="444" r="24" fill="#1D4ED8"/>
+<text x="92" y="450" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">SI</text>
+<text x="130" y="438" font-size="16" font-weight="800" fill="#0B2A6F">Sofyan Ilham Noviansyah</text>
+<text x="130" y="458" font-size="12" font-weight="600" fill="#2563EB">19 Th · CEO Toko Ban &amp; Oli AEROBAN · Takeran, Magetan</text>
+<rect x="68" y="484" width="500" height="74" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+<text x="82" y="504" font-size="11" font-weight="800" fill="#15803D">TUJUAN (GOALS)</text>
+<text x="82" y="524" font-size="12" fill="#0B2A6F">Lihat selisih harga jual-beli, stok tersedia/kosong, laba bersih</text>
+<text x="82" y="541" font-size="12" fill="#0B2A6F">&amp; cetak struk.</text>
+<rect x="68" y="570" width="500" height="74" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+<text x="82" y="590" font-size="11" font-weight="800" fill="#B91C1C">KENDALA (PAIN POINTS)</text>
+<text x="82" y="610" font-size="12" fill="#0B2A6F">Kelalaian pencatatan stok &amp; tagihan distributor, dana usaha</text>
+<text x="82" y="627" font-size="12" fill="#0B2A6F">tercampur pribadi.</text>
+<rect x="608" y="400" width="540" height="262" rx="18" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+<circle cx="652" cy="444" r="24" fill="#1D4ED8"/>
+<text x="652" y="450" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">TS</text>
+<text x="690" y="438" font-size="16" font-weight="800" fill="#0B2A6F">Tizan Surya</text>
+<text x="690" y="458" font-size="12" font-weight="600" fill="#2563EB">41 Th · Pemilik Kedai Omah Kopi · Kawedanan, Magetan</text>
+<rect x="628" y="484" width="500" height="74" rx="12" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+<text x="642" y="504" font-size="11" font-weight="800" fill="#15803D">TUJUAN (GOALS)</text>
+<text x="642" y="524" font-size="12" fill="#0B2A6F">Pasokan bahan baku tercatat rapi, olah data penjualan cepat &amp;</text>
+<text x="642" y="541" font-size="12" fill="#0B2A6F">efektif.</text>
+<rect x="628" y="570" width="500" height="74" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+<text x="642" y="590" font-size="11" font-weight="800" fill="#B91C1C">KENDALA (PAIN POINTS)</text>
+<text x="642" y="610" font-size="12" fill="#0B2A6F">Catatan masuk-keluar sulit, bahan baku rusak, butuh dana ekstra</text>
+<text x="642" y="627" font-size="12" fill="#0B2A6F">mendadak.</text>
+</svg>
